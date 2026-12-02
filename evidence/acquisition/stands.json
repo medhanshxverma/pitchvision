@@ -1,0 +1,19 @@
+{
+  "id": "stands",
+  "creator": "Niels Elgaard Larsen",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona_goal.ogv",
+  "file": "stands.ogv",
+  "sha256": "1f94d389481d1f6d80a3ccf4a91a1d0d414cdca4db241f4f2b0d0b372d7cf545",
+  "metadata": {
+    "reported_fps": 11.583333333333334,
+    "fps_basis": "container average",
+    "width": 640,
+    "height": 480,
+    "codec": "theora",
+    "fps": 11.583333333333334,
+    "duration": 69.268879,
+    "bytes": 16839397
+  }
+}

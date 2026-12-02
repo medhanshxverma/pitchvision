@@ -1,0 +1,9 @@
+{
+  "sampled_frames": 144,
+  "frames_with_candidates": 144,
+  "detections": 738,
+  "multi_candidate_frames": 138,
+  "longest_consecutive_frames": 144,
+  "threshold": 0.12,
+  "verified_identities": 0
+}
