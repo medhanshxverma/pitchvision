@@ -2,13 +2,15 @@
 
 **Football. Decoded.**
 
+[**Open the live Film Room →**](https://medhanshxverma.github.io/pitchvision/) · [Download Field Edition v2.0.0](https://github.com/medhanshxverma/pitchvision/releases/tag/v2.0.0)
+
 **Field Edition** · Soccer player tracking, from video frame to inspectable evidence.
 
 Pause a clip and select a player. PitchVision shows the detector box, the track’s visible history and its position on a synchronized map. Each point can be traced to an exported observation. A Python pipeline processes new footage. The offline Film Room replays its results.
 
 ![The Field Edition Film Room with soccer footage, a selected track and synchronized tactical view](assets/screenshots/field/film-room.png)
 
-**Try it in 30 seconds.** Extract the source and open **PitchVision.html**. Press **Play**, pause, then select a track in the video or the menu. Choose between the 14-second overhead game (686 observed boxes) and 12 seconds of ground-level training (2,319 observed boxes). Switch on occupancy to see the spatial distribution up to the current frame. It works offline without Python. Installing the [release packs](#the-full-offline-field-edition) opens the full application at the same entry point.
+**Try it in 30 seconds.** Open the live Film Room above, or extract the current repository and open **PitchVision.html**. Press **Play**, pause, then select a track in the video or the menu. Choose between the 14-second overhead game (686 observed boxes) and 12 seconds of ground-level training (2,319 observed boxes). Switch on occupancy to see the spatial distribution up to the current frame. It works offline without Python. Installing the [release packs](#the-full-offline-field-edition) opens the full application at the same entry point.
 
 [Watch genuine annotated training footage](site/ground-annotated.mp4) · [Watch the 69-second Field Edition walkthrough](assets/demo/PitchVision-Field-Demo.mp4) · [Interview study guide](docs/PitchVision-Field-Interview-Guide.pdf) · [Validation report](docs/PitchVision-Field-Validation.pdf)
 
@@ -128,8 +130,8 @@ Install `.[browser]` for the browser checks. Run `python -m scripts.check_previe
 
 ## Rights, history and authorship
 
-The source retains AGPL-3.0. Video, screenshots, fonts and provider data have individual licenses. The preview uses Maximilian Schönherr’s Wikimedia Commons recording under CC BY-SA 4.0. The full edition adds licensed Wikimedia footage and two processed TeamTrack v6 excerpts. The publication excludes weights, raw TeamTrack downloads, Metrica position files and restricted research footage. SoccerTrack v2 was investigated. The measured university results use **TeamTrack**.
+The source retains AGPL-3.0. Video, screenshots, fonts and provider data have individual licenses. The hosted preview uses overhead footage by Maximilian Schönherr (CC BY-SA 4.0) and ground-level footage by Evworo (CC BY-SA 3.0). The full edition adds licensed Wikimedia footage and two processed TeamTrack v6 excerpts. The publication excludes weights, raw TeamTrack downloads, Metrica position files and restricted research footage. SoccerTrack v2 was investigated. The measured university results use **TeamTrack**.
 
 Medhansh Verma specified this December 2026 reconstruction of his earlier OpenCV and YOLOv8 soccer project. Codex wrote and ran the reconstruction, acquired the footage, produced the measurements and drafted the documentation. The earlier student source was unavailable. The portfolio release tag is **v2.0.0**. The preserved Field Edition engine reports **3.0.0**.
 
-[Software license](LICENSE) · [Third-party credits](THIRD_PARTY_NOTICES.md) · [Footage and dataset register](docs/field/sources.md) · [Dependency inventory](docs/publication/DEPENDENCIES.md) · [Reconstruction record](docs/reconstruction_history.md) · [Publication audit](docs/publication/AUDIT.md) · [Private publishing and Pages](docs/publication/PUBLISH.md) · [Portfolio wording](docs/publication/PORTFOLIO.md)
+[Software license](LICENSE) · [Third-party credits](THIRD_PARTY_NOTICES.md) · [Footage and dataset register](docs/field/sources.md) · [Dependency inventory](docs/publication/DEPENDENCIES.md) · [Reconstruction record](docs/reconstruction_history.md) · [Publication audit](docs/publication/AUDIT.md) · [Maintainer publishing guide](docs/publication/PUBLISH.md) · [Portfolio wording](docs/publication/PORTFOLIO.md)
