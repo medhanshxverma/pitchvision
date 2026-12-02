@@ -1,0 +1,41 @@
+{
+  "roi_xywh": [
+    256,
+    140,
+    768,
+    270
+  ],
+  "radius_px": 12,
+  "frames": [
+    0,
+    4,
+    8
+  ],
+  "method": "Visually marked person centers on three prepared frames before reading predictions. AI-assisted, no independent reviewer. One-to-one thresholded center matches of confirmed tracks; no box or identity ground truth.",
+  "results": {
+    "full": {
+      "matches": 4,
+      "proposed": 5,
+      "labeled": 27,
+      "observations": 205,
+      "frames_analyzed": 112,
+      "track_segments": 18,
+      "inference_seconds": 5.8851816710375715,
+      "processing_seconds": 18.494991325002047,
+      "effective_fps": 6.055693567619859,
+      "tiled": false
+    },
+    "tiled": {
+      "matches": 16,
+      "proposed": 16,
+      "labeled": 27,
+      "observations": 686,
+      "frames_analyzed": 112,
+      "track_segments": 38,
+      "inference_seconds": 43.80208559399034,
+      "processing_seconds": 56.71716243300034,
+      "effective_fps": 1.9747109198614257,
+      "tiled": true
+    }
+  }
+}

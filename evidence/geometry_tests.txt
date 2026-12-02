@@ -1,0 +1,11 @@
+✔ sample interval, last frame and bounds (2.172235ms)
+✔ skip gaps and movement entering a cropped interval (0.838853ms)
+✔ hull, image ground point and closed histogram boundary (0.386504ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 115.9484

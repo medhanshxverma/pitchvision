@@ -1,0 +1,25 @@
+[build-system]
+requires=["setuptools>=69"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="pitchvision-soccer-analytics"
+version="3.0.0"
+description="Track visible people in soccer footage and inspect movement in image or calibrated pitch coordinates."
+requires-python=">=3.11,<3.13"
+license={file="LICENSE"}
+dependencies=[
+ "torch==2.7.1", "torchvision==0.22.1", "ultralytics==8.3.228", "lap==0.5.12",
+ "opencv-python==4.11.0.86", "numpy>=1.26,<2.4", "pandas==2.2.3", "scipy>=1.13,<1.18",
+ "matplotlib>=3.8,<3.11", "plotly==6.4.0", "streamlit==1.51.0"
+]
+[project.optional-dependencies]
+test=["pytest==8.4.2"]
+research=["motmetrics==1.4.0", "kagglehub>=0.3,<2"]
+browser=["playwright>=1.50,<2"]
+[project.scripts]
+pitchvision="pitchvision.cli:main"
+[tool.setuptools]
+packages=["pitchvision","scripts"]
+[tool.pytest.ini_options]
+testpaths=["tests"]

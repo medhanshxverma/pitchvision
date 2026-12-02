@@ -1,0 +1,23 @@
+# Footage and tracking sources
+
+The collection contains several camera views of the same fixture. Each sequence has its own timestamps, source digest, settings and credit. The starts in the manifest refer to the source recording. They rarely match the stadium clock. The applied edits remove audio, resample the source and render boxes on a second copy. The PDF and HTML guides use small credited frames from these excerpts.
+
+| Source | What the release includes | Evidence and terms |
+| --- | --- | --- |
+| Ajax v Real Madrid, February 2019 | Real Madrid's pitch-side editorial montage and a separate training excerpt. The montage cuts between warm-up and on-pitch action. | Real Madrid, CC BY 3.0. Commons reviewer Elphie recorded the original YouTube license. [File page](https://commons.wikimedia.org/wiki/File:Ajax_v_Real_Madrid_2019.webm) |
+| FC Utrecht v Ajax, October 2023 | Supporter view from behind the goal, plus a closer daytime passage | FCUFAN, CC BY 3.0. Review by Elphie. [File page](https://commons.wikimedia.org/wiki/File:Utrecht_v_Ajax_2023_edited.webm) |
+| Ajax v FC Utrecht, December 2024 | Away-end views across a floodlit pitch | FCUFAN, CC BY 3.0. Review by Elphie. [File page](https://commons.wikimedia.org/wiki/File:Ajax_v_Utrecht_Dec_2024_edited.webm) |
+| FC Utrecht v Ajax, April 2025 | Supporter recording with a sun/shade split across the field | FCUFAN, CC BY 3.0. Review by Takipoint123. [File page](https://commons.wikimedia.org/wiki/File:Utrecht_v_Ajax_Apr_2025.webm) |
+| TeamTrack, version 6 | Two disjoint 30-second university test windows from one panoramic camera. Each source includes its original video, sequence information and MOT reference labels. | Atom Scott and colleagues, CVPR Workshops 2024. The authors' Kaggle **dataset** record lists MIT. A metadata receipt and license text are in data/teamtrack. [Dataset](https://www.kaggle.com/datasets/atomscott/teamtrack/versions/6) · [Paper](https://openaccess.thecvf.com/content/CVPR2024W/CVsports/html/Scott_TeamTrack_A_Dataset_for_Multi-Sport_Multi-Object_Tracking_in_Full-pitch_Videos_CVPRW_2024_paper.html) |
+| Metrica Sports | An anonymized minute from Sample Game 1, player and ball positions at 5 Hz with the provider's corresponding event times. | Metrica requests acknowledgment for public use. Pitch dimensions and axis origin follow its README. [Provider](https://github.com/metrica-sports/sample-data) |
+| SkillCorner | One minute of match 1874553, Brisbane v Adelaide, including each player's observed/extrapolated flag | SkillCorner, MIT. Coordinates are converted from centered meters to a top-left plotting grid. Data license is included. [Provider](https://github.com/SkillCorner/opendata) |
+
+## Research candidates
+
+- **SoccerTrack v2.** The authors release their dataset under CC BY 4.0. The Hugging Face form requests contact sharing. The official public Drive mirror listed paired match clips and labels, but returned a quota page for the labels and sampled videos. No paired v2 result appears in the benchmark. [Authors' access paths](https://github.com/AtomScott/SoccerTrack-v2) · [Data license](https://github.com/AtomScott/SoccerTrack-v2/blob/main/LICENSE-DATA)
+- **Original SoccerTrack.** The authors' public catalog identifies annotated drone and panoramic footage. Its Kaggle dataset metadata lists LGPL 3.0. Individual legacy download URLs returned 404. The benchmark uses the separately licensed TeamTrack release through its official client. [Catalog](https://www.kaggle.com/datasets/atomscott/soccertrack)
+- **Alfheim Stadium.** The research directory describes video and player positions. Public redistribution of those recordings was unconfirmed, so the archive carries no Alfheim media or physical-distance validation. [Research directory](https://qualinet.github.io/databases/video/soccer_video_and_player_position_dataset/)
+- **SportsMOT and SoccerNet.** SportsMOT includes professional sports broadcast material. SoccerNet requires authorized access for protected videos. Rights for bundling these match recordings were unconfirmed. [SportsMOT](https://github.com/MCG-NJU/SportsMOT) · [SoccerNet](https://www.soccer-net.org/data)
+- **Utrecht v Ajax, March 2020.** The Commons file's YouTube review template lacked a named reviewer at inspection. The file was excluded. [File page](https://commons.wikimedia.org/wiki/File:Utrecht_v_Ajax_Mar_2020.webm)
+
+Sources from earlier releases and their redistribution decisions are documented in [the original source register](../data_sources.md). Licenses apply asset by asset. Club and provider names identify sources. No endorsement is implied.

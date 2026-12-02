@@ -1,0 +1,13 @@
+PitchVision portfolio preview. Source code: GNU AGPL version 3. See COPYING.txt.
+The HTML, CSS, JavaScript and saved observations used by this preview are served
+alongside this file. The full inference source is in the parent project checkout.
+
+Video: "Amateurfußball Torschuss von oben.webm", Maximilian Schönherr.
+https://commons.wikimedia.org/wiki/File:Amateurfu%C3%9Fball_Torschuss_von_oben.webm
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: 14-second silent excerpt, 8 fps, resized. The annotating display,
+poster frame and visual derivatives retain this license.
+
+Research measurements: PitchVision, using the MIT-licensed TeamTrack v6
+dataset by Atom Scott and colleagues. The university recordings are separate
+from the overhead video. https://www.kaggle.com/datasets/atomscott/teamtrack

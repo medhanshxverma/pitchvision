@@ -1,0 +1,19 @@
+{
+  "id": "shooting",
+  "creator": "Like tears in rain",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Match_de_football_France-Allemagne_-_16_octobre_2018_-_Entra%C3%AEnement_fran%C3%A7ais_aux_tirs_(1).ogv",
+  "file": "shooting.ogv",
+  "sha256": "6f1cbfb701caff92fbd11304c99f486f8f03209c4cd072a52d8480d754128128",
+  "metadata": {
+    "reported_fps": 30.0,
+    "fps_basis": "container average",
+    "width": 1920,
+    "height": 1080,
+    "codec": "theora",
+    "fps": 30.0,
+    "duration": 20.8,
+    "bytes": 51553657
+  }
+}

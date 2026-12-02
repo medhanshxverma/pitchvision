@@ -1,0 +1,51 @@
+{
+  "image_size": [
+    1280,
+    720
+  ],
+  "start": 0,
+  "source_sha256": "42e9d2a0468a7fc08622eccabea2bd640324f9550d1909f99ead0e49a1bfeac0",
+  "unit": "normalized",
+  "bounds": [
+    1,
+    1
+  ],
+  "image_points": [
+    [
+      350,
+      250
+    ],
+    [
+      341,
+      292
+    ],
+    [
+      945,
+      260
+    ],
+    [
+      948,
+      302
+    ]
+  ],
+  "pitch_points": [
+    [
+      0.14,
+      0.43
+    ],
+    [
+      0.14,
+      0.57
+    ],
+    [
+      0.86,
+      0.43
+    ],
+    [
+      0.86,
+      0.57
+    ]
+  ],
+  "dimension_source": "Estimated four front post bases of two portable goals. Equal goalmouth widths assumed; no surveyed field dimensions.",
+  "scope": "Local goal-aligned window; boundaries and physical scale unknown."
+}

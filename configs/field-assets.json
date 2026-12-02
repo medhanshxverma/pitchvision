@@ -1,0 +1,1730 @@
+{
+  "evidence/baselines/teamlate/annotated.mp4": {
+    "bytes": 4148488,
+    "sha256": "6d3c5b58004be8876c7979507cc8e0abecd3173256c5adeebbc99740148a904d"
+  },
+  "evidence/baselines/teamlate/configuration.json": {
+    "bytes": 641,
+    "sha256": "2e36c02d79c2a6d89f44081b51c2462e741120e2c020d767ca3f6f051cb80e95"
+  },
+  "evidence/baselines/teamlate/heatmap_px.png": {
+    "bytes": 32509,
+    "sha256": "55975965cf00d7b9b7c9caa62b09ce92f07a297de4bb38d1eaef4ad78bdb29f8"
+  },
+  "evidence/baselines/teamlate/metadata.json": {
+    "bytes": 2885,
+    "sha256": "1acec473c4782c5a9250ff08e03323ee2bb15764466eb82921fa0b5b0b7625f6"
+  },
+  "evidence/baselines/teamlate/observations.csv": {
+    "bytes": 38320,
+    "sha256": "8daf4592389ea305ac6bbb64697e5aaae56f358c4d008af3ccbe75663cdafe32"
+  },
+  "evidence/baselines/teamlate/original.mp4": {
+    "bytes": 3619496,
+    "sha256": "95aec20133217f53d311cc675b3d32472f16758108f0ab831b3d92ca3540ebde"
+  },
+  "evidence/baselines/teamlate/player_metrics.csv": {
+    "bytes": 351,
+    "sha256": "ec8a5bde8fdcd0a73e49035913d3b923ae3815ef20123685ae79a4a678585af3"
+  },
+  "evidence/baselines/teamlate/preview.jpg": {
+    "bytes": 530875,
+    "sha256": "39542e4ea2ee3eb757ea6fdc3b0f2f89850c6cd674fcb26bcb9373d88d7393ea"
+  },
+  "evidence/baselines/teamlate/processing.log": {
+    "bytes": 878,
+    "sha256": "8627e2613d22942f75e31d5f041d8f2697bb17ee4d1669800a94fb385198dd5c"
+  },
+  "evidence/baselines/teamlate/quality.json": {
+    "bytes": 169,
+    "sha256": "2bc5496031667452ba3d8d12558402038613d1a046383b9ffe613c7b4ce3d555"
+  },
+  "evidence/baselines/teamlate/report.html": {
+    "bytes": 820078,
+    "sha256": "45ef622bc115fb1e5e397bd2e3bba27fddcefcbb96f2e33d3ef173ce63a0bbfc"
+  },
+  "evidence/baselines/teamlate/spacing_px.png": {
+    "bytes": 26758,
+    "sha256": "7c3488125fdf4af3abcc6373b19e524ab9527504a5d65f0883aa18906b9fbdc8"
+  },
+  "evidence/baselines/teamlate/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "evidence/baselines/teamlate/tracking.json": {
+    "bytes": 52038,
+    "sha256": "69555a58f6256f84f8a91b690ea253471239c0908f1ff7e8f821055df8c13f10"
+  },
+  "evidence/baselines/teamlate/tracks.csv": {
+    "bytes": 22536,
+    "sha256": "8d2113bb118eca27e7c1b2ab80f3f1c29bdadd9118dcedc0a7fd01d33046d1bf"
+  },
+  "evidence/baselines/teamlate/trajectories_px.png": {
+    "bytes": 22323,
+    "sha256": "51d036bf1206cd6803ef1dc57779f0ceb6907c4773f5d0ad0731c81284658983"
+  },
+  "evidence/baselines/teamside/annotated.mp4": {
+    "bytes": 5011524,
+    "sha256": "45e92d8b05220f7c66a979a05e662981812594fa496add927fb99cf80696e4de"
+  },
+  "evidence/baselines/teamside/configuration.json": {
+    "bytes": 641,
+    "sha256": "984a366d7ee98f37dbe1792e3c8ea81cd7ed87fb358a0e4140aca2bc81b3d7ee"
+  },
+  "evidence/baselines/teamside/heatmap_px.png": {
+    "bytes": 32294,
+    "sha256": "e570adee4c737275b72a241627b40ebe60b2d7f5cf8fc00049569346ceed697b"
+  },
+  "evidence/baselines/teamside/metadata.json": {
+    "bytes": 2893,
+    "sha256": "00b5f821d83e3bd7ac1c6097c46db578ef06236376576b7d62cb40fb578d6f8e"
+  },
+  "evidence/baselines/teamside/observations.csv": {
+    "bytes": 106033,
+    "sha256": "57abdc242dffb5f55ee67659af96981f535d855c37624d71667f908fa07a0bfb"
+  },
+  "evidence/baselines/teamside/original.mp4": {
+    "bytes": 4182022,
+    "sha256": "200fc0e64a88b18627ca538b4d97e4bb8fc0b0f124b48e997e735e729e6db8b9"
+  },
+  "evidence/baselines/teamside/player_metrics.csv": {
+    "bytes": 1043,
+    "sha256": "d21b59326eaf6e16f13e007b197cf759f0bc94654d893551c6c7270be268e090"
+  },
+  "evidence/baselines/teamside/preview.jpg": {
+    "bytes": 507725,
+    "sha256": "5f7137688fc09a6168eb851ce267151e8eac29b202733efb3e31cd394f310b3e"
+  },
+  "evidence/baselines/teamside/processing.log": {
+    "bytes": 878,
+    "sha256": "b0450d7532175181ff3ab282b91f756d559711ef95c54d397bf86fdd6c2d9af2"
+  },
+  "evidence/baselines/teamside/quality.json": {
+    "bytes": 169,
+    "sha256": "70017fd150d273300ce519e7be71dc09761b7fb368609ab96febf9439601c624"
+  },
+  "evidence/baselines/teamside/report.html": {
+    "bytes": 796094,
+    "sha256": "f4ac330423c9b791123ddeacba6cb98fab6b8860782d4bbafb15a618a1fb1e80"
+  },
+  "evidence/baselines/teamside/spacing_px.png": {
+    "bytes": 27716,
+    "sha256": "560250e73a2f3424e3433bd48292c36bce5779ad37c70cf7690a416bae3c622b"
+  },
+  "evidence/baselines/teamside/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "evidence/baselines/teamside/tracking.json": {
+    "bytes": 137153,
+    "sha256": "82def503077b18e537322724441e72850515f99f307daf92c602ab93be3e0e0d"
+  },
+  "evidence/baselines/teamside/tracks.csv": {
+    "bytes": 59624,
+    "sha256": "7be1cf990c1a4a8dbb226a0ce21daa9fd14e8a314f556e04bb3a3a4580f2d1b5"
+  },
+  "evidence/baselines/teamside/trajectories_px.png": {
+    "bytes": 25202,
+    "sha256": "fcf36db05e33c6fe9f414147ab1934e66036bdbdd782f8477b3241491a4406fd"
+  },
+  "evidence/det_yolov8n_1280.csv": {
+    "bytes": 339659,
+    "sha256": "77e82e074b34b6a43b8286e6b33422558b30f8b86c167ab70b20e62ced050adc"
+  },
+  "evidence/det_yolov8s_1280.csv": {
+    "bytes": 345807,
+    "sha256": "f9be72813be74d6170a84957384b529973868fd12aafdec6d90aca4ff9ebe52d"
+  },
+  "evidence/det_yolov8s_640.csv": {
+    "bytes": 245644,
+    "sha256": "b886cc087fd419840573555330ff160978b9845c761e4493da823d8f82c0147e"
+  },
+  "evidence/grass/ajax23.csv": {
+    "bytes": 372543,
+    "sha256": "3b0f91a424089225eb911cdb1f4cbbb555dad6c68265cefdd2ae85ef87a0e79c"
+  },
+  "evidence/grass/ajax23.json": {
+    "bytes": 134,
+    "sha256": "eb3943d10183801c57c887c89072d4df76183548e13ab211eaf5d9a2a3ef1716"
+  },
+  "evidence/grass/ajax24.csv": {
+    "bytes": 295540,
+    "sha256": "bcd8d7d1390c641bdcef9f63cc4a7a1b9238bb5744ce85907e235360f1436a02"
+  },
+  "evidence/grass/ajax24.json": {
+    "bytes": 132,
+    "sha256": "9aba8678524b5bbc2e30876092af9c3cf63c26a141a4bb394306a8e3516d1552"
+  },
+  "evidence/grass/ajax25.csv": {
+    "bytes": 326729,
+    "sha256": "a382aa5627c62fa5c437ea1bc3a3b72ff73f35b933b1a57bf982e7cd51030659"
+  },
+  "evidence/grass/ajax25.json": {
+    "bytes": 134,
+    "sha256": "385d9982ef37577886c349146b0b4c3b31055811e86b048932ffe445b9b475bf"
+  },
+  "evidence/grass/amsterdamnight.csv": {
+    "bytes": 214337,
+    "sha256": "8e5734742826857acf1a95e35d00a3d8863dcf786916477fdb2131d1f13e4555"
+  },
+  "evidence/grass/amsterdamnight.json": {
+    "bytes": 140,
+    "sha256": "12e9180e2067e88641afb73ff39809f19e432e5aeee839b533fd966e3e8a39d4"
+  },
+  "evidence/grass/madrid.csv": {
+    "bytes": 155608,
+    "sha256": "7c3c9a89b1a65d0bc79d502f457999b566ec924fc487382a99d834dca6bf2ae9"
+  },
+  "evidence/grass/madrid.json": {
+    "bytes": 133,
+    "sha256": "1ce46d1516e370dcabb09574ecac9fac02b15f0e4594ff6bd9734d1074f78e66"
+  },
+  "evidence/grass/utrechtday.csv": {
+    "bytes": 367468,
+    "sha256": "d43e04c68e1af2268bdd683dc8c379983a480850ff1be6c924e85c85afec1aa7"
+  },
+  "evidence/grass/utrechtday.json": {
+    "bytes": 138,
+    "sha256": "b8d562f33bb2a9354e12c6938622636671a3407efe88aa34f3b9f304dff6d529"
+  },
+  "evidence/grass/warmup.csv": {
+    "bytes": 131566,
+    "sha256": "e6ae5d44438075f69ceb96051d9e96733df0a5a3f63884f9d01a6bd079f7b971"
+  },
+  "evidence/grass/warmup.json": {
+    "bytes": 131,
+    "sha256": "f3b87b6212ddc147d9587964c166f8dbf656c0e8cbd4c5429db20af0dbd409c8"
+  },
+  "evidence/timing/teamlate-full/configuration.json": {
+    "bytes": 639,
+    "sha256": "f7fe2101783f3ed5f1900c02ddcf0c4e25c9059ba424f3089a8ade6397350d7e"
+  },
+  "evidence/timing/teamlate-full/metadata.json": {
+    "bytes": 2006,
+    "sha256": "37765ac2af02ac0e97a44f9742dd81f691a5061694b7d1c6c19b48eb86cfaf8f"
+  },
+  "evidence/timing/teamlate-full/observations.csv": {
+    "bytes": 1630,
+    "sha256": "9272486962d984eb4d056b16cf7ac89e167d5697e4dc41a0e2fd9a01e7d10e2c"
+  },
+  "evidence/timing/teamlate-full/player_metrics.csv": {
+    "bytes": 254,
+    "sha256": "969700413581cb8ff43ef37dbcb95d3b9989e925e772882271a8de6bb587168a"
+  },
+  "evidence/timing/teamlate-full/quality.json": {
+    "bytes": 164,
+    "sha256": "4fc1ad4a377b4a9d19c68554a43dc0bb11b325a42287e29038c8b5d4ff6c1422"
+  },
+  "evidence/timing/teamlate-full/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "evidence/timing/teamlate-full/tracking.json": {
+    "bytes": 1937,
+    "sha256": "9008602e88e724ab37d49de4b36ccb1e457cc4ac569e3cee347356401349f451"
+  },
+  "evidence/timing/teamlate-full/tracks.csv": {
+    "bytes": 1014,
+    "sha256": "368d5e038c56dc5dd79d3da1a26ccc67b86cd3a15168bdd74cb4606a95de4f3c"
+  },
+  "evidence/timing/teamlate-tiles/configuration.json": {
+    "bytes": 638,
+    "sha256": "03f1bb33cdff1645ed9dfa9a1e95cc412cc250f450cf710c372065537c704d23"
+  },
+  "evidence/timing/teamlate-tiles/metadata.json": {
+    "bytes": 2010,
+    "sha256": "31e189de2fe298da66e056ba1c79a3ad64f6c4687bccb1ccebfba4557caa592c"
+  },
+  "evidence/timing/teamlate-tiles/observations.csv": {
+    "bytes": 55300,
+    "sha256": "0105f8f54f72550670ee4558ded9c1185827638bc3f21e07560ad4205ce4db64"
+  },
+  "evidence/timing/teamlate-tiles/player_metrics.csv": {
+    "bytes": 1826,
+    "sha256": "613694644561294d55a746a8b571f07c137cade278d8405ddf11f1ce785e8db5"
+  },
+  "evidence/timing/teamlate-tiles/quality.json": {
+    "bytes": 167,
+    "sha256": "331bd0a37a03be6d67777b12c1c4616ea3460677463dc75c82f75b77d138ba39"
+  },
+  "evidence/timing/teamlate-tiles/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "evidence/timing/teamlate-tiles/tracking.json": {
+    "bytes": 73012,
+    "sha256": "995b939dc0acd93095100eca795eecf9461dae08d9897051b3542799ebd82d59"
+  },
+  "evidence/timing/teamlate-tiles/tracks.csv": {
+    "bytes": 31614,
+    "sha256": "3e06535e02d7026a05fda2e00601e674d4161d884a61d19be20ee51a0e05bfb2"
+  },
+  "evidence/timing/teamside-full/configuration.json": {
+    "bytes": 639,
+    "sha256": "0b8996d98ef815c6c581b52b99efef4fe6485256d2720d6c72201eb8de2877f7"
+  },
+  "evidence/timing/teamside-full/metadata.json": {
+    "bytes": 2007,
+    "sha256": "c5397251ad12f3ca9bca7b6ca060048a2131f25144a3fa0588bc44303a5f6b21"
+  },
+  "evidence/timing/teamside-full/observations.csv": {
+    "bytes": 23582,
+    "sha256": "d7a9b88e5caeae2ec705e92e30eb801096a88eba519b1b4d380b72b76e0eab2a"
+  },
+  "evidence/timing/teamside-full/player_metrics.csv": {
+    "bytes": 627,
+    "sha256": "5cdae7e1d7c36e764b18662b7c4eecd77eec56109dd9d70784a2a9aa375dbbde"
+  },
+  "evidence/timing/teamside-full/quality.json": {
+    "bytes": 165,
+    "sha256": "a464ff073ae96843bd72cf00e5b7c0d014afb35bb4278e85539776423b30bdd2"
+  },
+  "evidence/timing/teamside-full/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "evidence/timing/teamside-full/tracking.json": {
+    "bytes": 30572,
+    "sha256": "44c88bea6c4b53340587ea0518194cbd5bd56e347a8e2d6c9fcccbf78726a955"
+  },
+  "evidence/timing/teamside-full/tracks.csv": {
+    "bytes": 13394,
+    "sha256": "7bf0e4cb14de566b48b2be106e8dc6be50e29f2beec087e221730b64a85c1dc8"
+  },
+  "evidence/timing/teamside-tiles/configuration.json": {
+    "bytes": 638,
+    "sha256": "b2e7f9063f28231e1f6cac8f4992df48601634d36b2cc9cf7884ed6cf0679704"
+  },
+  "evidence/timing/teamside-tiles/metadata.json": {
+    "bytes": 2032,
+    "sha256": "07e4540a23ef7653ba5061b4d736be62f9430f900c2f881769bc491ee4b88775"
+  },
+  "evidence/timing/teamside-tiles/observations.csv": {
+    "bytes": 94897,
+    "sha256": "a23858d450a796828da7eb1cfe886b96a586dbc992d9bf8b6c843ed17e9ac480"
+  },
+  "evidence/timing/teamside-tiles/player_metrics.csv": {
+    "bytes": 2866,
+    "sha256": "c20e6f7f5887a1e617c14a4f4462a5994ba06bc3fd8a31990bd95e5228ca1227"
+  },
+  "evidence/timing/teamside-tiles/quality.json": {
+    "bytes": 167,
+    "sha256": "1c963d4222235db7d97d04867bda6a68ac69e6ef878296062d9129c3f545679d"
+  },
+  "evidence/timing/teamside-tiles/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "evidence/timing/teamside-tiles/tracking.json": {
+    "bytes": 125437,
+    "sha256": "c64a504c3eef26f055fd19568a97c05b27531608b8e2c9edf2e5d9eee3c53085"
+  },
+  "evidence/timing/teamside-tiles/tracks.csv": {
+    "bytes": 53984,
+    "sha256": "113b64d078deb8165520895227e2ecff6d8616d161793722b6300f8220eb391b"
+  },
+  "evidence/trial_yolov8n_1280_default.csv": {
+    "bytes": 50839,
+    "sha256": "632de6ad3686dfb5739cb74c95376ff484f424727eb80d84f52f289765423169"
+  },
+  "evidence/trial_yolov8s_1280_buffer.csv": {
+    "bytes": 55285,
+    "sha256": "1958f64919077c92bf6af6ecf5a26d11fda8549099811e438b1af738cb51b8c9"
+  },
+  "evidence/trial_yolov8s_1280_conf25.csv": {
+    "bytes": 53957,
+    "sha256": "62f25ab16a6723447435013049fe138156375e968b4ea2bfd2bb6bcb381c153b"
+  },
+  "evidence/trial_yolov8s_1280_default.csv": {
+    "bytes": 54016,
+    "sha256": "43572e90d062621a03d6512ae102014a458880c9e22d3b7a4a2b27ace80cecea"
+  },
+  "evidence/trial_yolov8s_1280_loose.csv": {
+    "bytes": 76547,
+    "sha256": "94124b691983aa3ef54a8397089bdadfdbc4cef604dd72e5bdc14de1522bda28"
+  },
+  "evidence/trial_yolov8s_1280_motion.csv": {
+    "bytes": 116039,
+    "sha256": "4df6d460c334a97417d8affd2138d9c99b914115b8bd7dec22fd6000a16ae62f"
+  },
+  "evidence/trial_yolov8s_1280_motion_loose.csv": {
+    "bytes": 127209,
+    "sha256": "8ae6689fe4802aa546aa656f86579312d6678797893efbce6114ad6ca4936b14"
+  },
+  "evidence/trial_yolov8s_1280_no_gmc.csv": {
+    "bytes": 53502,
+    "sha256": "80c3907f41512c5469dda821a7d17a1b1f42aca6b4bf71eedf4ac7ef82a97692"
+  },
+  "evidence/trial_yolov8s_1280_stride2.csv": {
+    "bytes": 18947,
+    "sha256": "9056982d2b0817e3b7531ca8371e7ca020f32d15da65250d62d29db770779b7e"
+  },
+  "evidence/trial_yolov8s_640_default.csv": {
+    "bytes": 46791,
+    "sha256": "d03a5c0b8968bdc7c6e86ce4f22d6506a57f4d0b6e98d64875746b674b27dfaf"
+  },
+  "outputs/demo_tracking/annotated.mp4": {
+    "bytes": 5381689,
+    "sha256": "86ef31ee3b2d4b4a57e807124e72373e44a1829c5e34b29b31bcd56a81d5ec08"
+  },
+  "outputs/demo_tracking/heatmap_px.png": {
+    "bytes": 38594,
+    "sha256": "56336a089344459be1286a7fe7e6737b79586c8951818e685aba25167efa5544"
+  },
+  "outputs/demo_tracking/metadata.json": {
+    "bytes": 2968,
+    "sha256": "97abebe6e8e8c349b03463bff7e6d7b0c394db7eae7ea48f4f3d14e5f9e6bf1a"
+  },
+  "outputs/demo_tracking/observations.csv": {
+    "bytes": 288887,
+    "sha256": "24f5a383c7ae6db603b15a6d950f896700f1c0ce781247a98e3044d3d03c326b"
+  },
+  "outputs/demo_tracking/original.mp4": {
+    "bytes": 5399176,
+    "sha256": "594fb2ac377c81ddff843238a34686539072d1bebee76a13001ac9228756b156"
+  },
+  "outputs/demo_tracking/player_metrics.csv": {
+    "bytes": 14962,
+    "sha256": "566a64d7f8a392e0dd39df7f5faa92615d0702fbb61c84a806a0b88883da9350"
+  },
+  "outputs/demo_tracking/preview.jpg": {
+    "bytes": 204597,
+    "sha256": "a92a97508ded2ddf775522b0c88a19d53f146ecee70918a6c409e1a29d30ef11"
+  },
+  "outputs/demo_tracking/processing.log": {
+    "bytes": 776,
+    "sha256": "80755bb16c55e1a2bb9f7fae9b9a3b36bd7fa1c99ead785c3e047957e822ff34"
+  },
+  "outputs/demo_tracking/report.html": {
+    "bytes": 292432,
+    "sha256": "0e5243b72adaeed209dc67851f425511fcc36bf7186ed31ed2136280ff95c826"
+  },
+  "outputs/demo_tracking/spacing_px.png": {
+    "bytes": 48834,
+    "sha256": "b0db5ff3a4fb5cf745cfdfdc1022f2de3ccefc1699fa4bc5e7d6ff07d2efcf29"
+  },
+  "outputs/demo_tracking/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/demo_tracking/tracks.csv": {
+    "bytes": 173808,
+    "sha256": "3bc34e1816e1b7348c0305e42b6d69b47643a541dc9e9a48445804bb1396fe9e"
+  },
+  "outputs/demo_tracking/trajectories_px.png": {
+    "bytes": 100170,
+    "sha256": "0bf129dc368128df0de7aee648b1a6ea249c5a2688184721542382e4a1b60913"
+  },
+  "outputs/field_ajax23/annotated.mp4": {
+    "bytes": 11595038,
+    "sha256": "47f69efafe1b166033631e67fe03e87c84e23a9c5b706545db9d3b95c2246fc6"
+  },
+  "outputs/field_ajax23/configuration.json": {
+    "bytes": 627,
+    "sha256": "6b90fa938edf34a1cbff840afa9f2c2d67ce875da50644ca6cf7f6208777cfa8"
+  },
+  "outputs/field_ajax23/heatmap_px.png": {
+    "bytes": 32626,
+    "sha256": "a68c3ad8d892a505562ff5cd1e3a5458b0163cf5cf7d070a2a18812d27a646a2"
+  },
+  "outputs/field_ajax23/metadata.json": {
+    "bytes": 4230,
+    "sha256": "7ef5d2c5ab078d0bcc24bb2c94c3f8d498179df64c5483198cd84a43e4c19dfe"
+  },
+  "outputs/field_ajax23/observations.csv": {
+    "bytes": 632979,
+    "sha256": "84375549ab6f7ddc91ded3394a28dc9c36973220ec0a970071630a0b11d92e24"
+  },
+  "outputs/field_ajax23/original.mp4": {
+    "bytes": 11837798,
+    "sha256": "5cdb103eae45867d9c63e36cfcd91d17a7fcb34ef252661aecde455a78322654"
+  },
+  "outputs/field_ajax23/player_metrics.csv": {
+    "bytes": 18517,
+    "sha256": "6e19fe90b66e477a64622da31bf0d7577b19a24ad7fa5e0bda278e1dfed97451"
+  },
+  "outputs/field_ajax23/preview.jpg": {
+    "bytes": 178309,
+    "sha256": "42695f25b7bb2fb72a5ce50c12ad650f5c4ad635c7b482f0d2dd74d979a64904"
+  },
+  "outputs/field_ajax23/processing.log": {
+    "bytes": 1774,
+    "sha256": "b2d3b9f094ec8b906f232c44000c135b207294956755db4bbf969eb2b322f7c2"
+  },
+  "outputs/field_ajax23/quality.json": {
+    "bytes": 170,
+    "sha256": "13ff8ad1610bdd1c935e6736101787e3b6a4a320f37942c748c93399ea594b4c"
+  },
+  "outputs/field_ajax23/report.html": {
+    "bytes": 557113,
+    "sha256": "e4868f4b1d24fc880756afff4498a68bba20080668edc1f60b7ebd5beabfa70f"
+  },
+  "outputs/field_ajax23/spacing_px.png": {
+    "bytes": 41007,
+    "sha256": "46b3416e2bae7e09dda7dd24132435dbd8c66b1ec808115456d8460974c9c6e7"
+  },
+  "outputs/field_ajax23/summary.pdf": {
+    "bytes": 390687,
+    "sha256": "5dedcfc5a577731809a9cdbf3da8236a54732e3a723d9162f4e11a4b9f5000c4"
+  },
+  "outputs/field_ajax23/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_ajax23/tracking.json": {
+    "bytes": 805138,
+    "sha256": "57f82a03d455641befee557ba7c49150d578107f2ce5abfd141c36db86ef6416"
+  },
+  "outputs/field_ajax23/tracks.csv": {
+    "bytes": 371840,
+    "sha256": "88d946ed7c49bf668d4a82d12ac1053b6db5573d815addf61f87aa0c7561eaaa"
+  },
+  "outputs/field_ajax23/trajectories_px.png": {
+    "bytes": 130033,
+    "sha256": "93e3326ede4a5f73fb0e17cd29b6bc453cf71a07496920ce3b168bf1c6883909"
+  },
+  "outputs/field_ajax24/annotated.mp4": {
+    "bytes": 10261763,
+    "sha256": "d01f36d37d7938eda8a34ce7c947555cedb179fe3067d4a8c8496f7d3f9a459e"
+  },
+  "outputs/field_ajax24/configuration.json": {
+    "bytes": 627,
+    "sha256": "e2ca26b8defc629657cd2495fd199b7e6149581ea43cb5c0602b162dcca1f218"
+  },
+  "outputs/field_ajax24/heatmap_px.png": {
+    "bytes": 32309,
+    "sha256": "65501aab7fbe2d26886ea9baf35c901b0a4e8d7e48d359d824e8fedfc68fd85c"
+  },
+  "outputs/field_ajax24/metadata.json": {
+    "bytes": 3945,
+    "sha256": "05a7dc45b36d3603821764dcf0e6883badc8bea6f8698a1722d5842b71e8c35c"
+  },
+  "outputs/field_ajax24/observations.csv": {
+    "bytes": 258162,
+    "sha256": "f52c5bcb04a30ecd1ea508078b740ea9d81f22fc8e7f25b7af7a1cc1d4851681"
+  },
+  "outputs/field_ajax24/original.mp4": {
+    "bytes": 10349524,
+    "sha256": "3a2b1748e96778d6665b9749d0f6815094434392b48274c39ff41bdea3c5ad22"
+  },
+  "outputs/field_ajax24/player_metrics.csv": {
+    "bytes": 8486,
+    "sha256": "86fe624759febbafcb2ebe431cb3ea10afc9af57a44fb202ed18c29f1fa583d0"
+  },
+  "outputs/field_ajax24/preview.jpg": {
+    "bytes": 188723,
+    "sha256": "fe6261e7a6d501bf2b0459beb7aaeb909d5bf7b3044a721178b3d875a1c7103d"
+  },
+  "outputs/field_ajax24/processing.log": {
+    "bytes": 1554,
+    "sha256": "3a533580923e222064cf5362222173e97804c972f2ae02c2cc1e999f93378800"
+  },
+  "outputs/field_ajax24/quality.json": {
+    "bytes": 168,
+    "sha256": "3018147468bddd475e5ca7599ec26c23b038a0778c95d48c9ea920345443a15a"
+  },
+  "outputs/field_ajax24/report.html": {
+    "bytes": 490996,
+    "sha256": "c43d55280f6b1c74b8b28d14d299a2257bd5b3cea15412d7e090b9a1387b5aae"
+  },
+  "outputs/field_ajax24/spacing_px.png": {
+    "bytes": 45275,
+    "sha256": "5a6ddc6c3884655c43c3aa78a586bcc2820e8b06440cf42e37a473834c8713d1"
+  },
+  "outputs/field_ajax24/summary.pdf": {
+    "bytes": 354423,
+    "sha256": "1d7ea28c9d76b3504416cd0116e2bfc904aaddb9636511e8105373312554fab3"
+  },
+  "outputs/field_ajax24/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_ajax24/tracking.json": {
+    "bytes": 327964,
+    "sha256": "cbfc0f2968ffeda2baa7ade93af028d2ba9db5ce239698ccdd60ecba539a688a"
+  },
+  "outputs/field_ajax24/tracks.csv": {
+    "bytes": 152523,
+    "sha256": "6df46072ec74a300ceabeffac4950629d0d0b11ab623ad8e03afbba72336d30e"
+  },
+  "outputs/field_ajax24/trajectories_px.png": {
+    "bytes": 83626,
+    "sha256": "c986cea3e095f3140552ba06da7aa7b5a684e7bd8c19dc4ee4788cdb894f3471"
+  },
+  "outputs/field_ajax25/annotated.mp4": {
+    "bytes": 8360144,
+    "sha256": "bffb4ea7b0db1921ff599b922713158458493cc8ff4681879b0dc5c62b81cfa8"
+  },
+  "outputs/field_ajax25/configuration.json": {
+    "bytes": 626,
+    "sha256": "9ec423150d849b2841c97b01ad44a321062b0e9bf251ae25aa0216a3b2024c52"
+  },
+  "outputs/field_ajax25/heatmap_px.png": {
+    "bytes": 36031,
+    "sha256": "8303f503f471adef58ed6fca530f7e91e85c0b59294215edf5e23dfb11f37037"
+  },
+  "outputs/field_ajax25/metadata.json": {
+    "bytes": 4139,
+    "sha256": "037ea9fb8f7181e8276fb246e0c09dbbf7e7247e3ecec46f3b1337ca44007c83"
+  },
+  "outputs/field_ajax25/observations.csv": {
+    "bytes": 497195,
+    "sha256": "c85ed34c9a0fd890b29e991817b5d24724da4cf1e66cce43b006a57926bf5d6a"
+  },
+  "outputs/field_ajax25/original.mp4": {
+    "bytes": 9471130,
+    "sha256": "faeaa2036bbf0548d7dad5e29e3161877d1b918f7afd5f7e0f5f8087aaa0717f"
+  },
+  "outputs/field_ajax25/player_metrics.csv": {
+    "bytes": 19110,
+    "sha256": "0a86362ff44a27a8761f4b449e234a43268d9531b476cfa2016af620d773ea4d"
+  },
+  "outputs/field_ajax25/preview.jpg": {
+    "bytes": 76634,
+    "sha256": "5a250abeb33e1463f5941d5892dc15ca5cd3def2f525c3adb76202c3d0b86eca"
+  },
+  "outputs/field_ajax25/processing.log": {
+    "bytes": 1723,
+    "sha256": "b9e09dc615df6f1533ce4e71c43be42fb3a3dc60835eefa07549a0f14efe1c6b"
+  },
+  "outputs/field_ajax25/quality.json": {
+    "bytes": 170,
+    "sha256": "34308c651afb9dd451e5a42c09ccbf80546e13cc07c135f43e85a86a98335811"
+  },
+  "outputs/field_ajax25/report.html": {
+    "bytes": 472962,
+    "sha256": "d88cdcee124abe8c071dcd31714fcc41438383c541ca5244af23e100c689af78"
+  },
+  "outputs/field_ajax25/spacing_px.png": {
+    "bytes": 43908,
+    "sha256": "ee3a25859268d51080b2b07b1a653f6174f992234ffdd61ccc0a9e4c32c4d094"
+  },
+  "outputs/field_ajax25/summary.pdf": {
+    "bytes": 291319,
+    "sha256": "7c3cc6fbfae3693e3bb431992c51436a9fe1cb69b823698c2d4908a17ac69b30"
+  },
+  "outputs/field_ajax25/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_ajax25/tracking.json": {
+    "bytes": 634804,
+    "sha256": "c7bc92f4ce1bfea38f5797b688fde10d0de1245bc0fda6015f1b8ec2722c859c"
+  },
+  "outputs/field_ajax25/tracks.csv": {
+    "bytes": 296684,
+    "sha256": "916300cca6ff24f0be28025be588c3796c2b3398df3c79764485da145cf1c224"
+  },
+  "outputs/field_ajax25/trajectories_px.png": {
+    "bytes": 161590,
+    "sha256": "437581b9213e78fe6ffdf62d9cba154aa2ba115f884990f30a22b5adb6a84b84"
+  },
+  "outputs/field_amsterdamnight/annotated.mp4": {
+    "bytes": 16036144,
+    "sha256": "767e45e9eaff21fc007eb2948bdce89247448f70423087c2492255f2a7123bc6"
+  },
+  "outputs/field_amsterdamnight/configuration.json": {
+    "bytes": 653,
+    "sha256": "c265bab547c00aa53c1b52dfb4f95bd860b8a50b8fc626bf9a3772d0a09e2803"
+  },
+  "outputs/field_amsterdamnight/heatmap_px.png": {
+    "bytes": 36154,
+    "sha256": "8722c5b79326df635c230b4a6e2f43aa35f34a11f622e891ef2ff23915e2cf9a"
+  },
+  "outputs/field_amsterdamnight/metadata.json": {
+    "bytes": 3567,
+    "sha256": "9d216dbf7522dc1bde8cdff71b25d343c169d4d2a02f0db33990e180cff5a350"
+  },
+  "outputs/field_amsterdamnight/observations.csv": {
+    "bytes": 119034,
+    "sha256": "0b3eae2b32a06b568deaf5d4a21dfd2a6b17965103a3ef0c2ffdd5a583a610e3"
+  },
+  "outputs/field_amsterdamnight/original.mp4": {
+    "bytes": 17404048,
+    "sha256": "bedb5efee30e23d89cbc29cf094fc20ca47073237d46eb6ec77f5087754979d3"
+  },
+  "outputs/field_amsterdamnight/player_metrics.csv": {
+    "bytes": 4296,
+    "sha256": "90e50fa12a6a7d5211799a6cc5f8c880bf58bf9f251d19fe9e28e9c6d4c41fb4"
+  },
+  "outputs/field_amsterdamnight/preview.jpg": {
+    "bytes": 439846,
+    "sha256": "093a6e378a8bcad209cbe284fdd05bb6220bc96ce8491cbf55d661647b8da8c6"
+  },
+  "outputs/field_amsterdamnight/processing.log": {
+    "bytes": 1203,
+    "sha256": "94cf7773119080b39c57215278a8d27ecf774b5dd40c251731a9646b6ebe4b8f"
+  },
+  "outputs/field_amsterdamnight/quality.json": {
+    "bytes": 168,
+    "sha256": "ee0152accd90dca166fcf821aa0c44e0f5daaea1bdba28a00590c03d7d8db2da"
+  },
+  "outputs/field_amsterdamnight/report.html": {
+    "bytes": 776058,
+    "sha256": "5200840cfe4269db6f695b358ab24ef3050080494c35561d328a0316ee35c8f0"
+  },
+  "outputs/field_amsterdamnight/spacing_px.png": {
+    "bytes": 43553,
+    "sha256": "df3d8905835191773ac06ade821937a66c31942606c76ae95ae1605f60d17189"
+  },
+  "outputs/field_amsterdamnight/summary.pdf": {
+    "bytes": 639126,
+    "sha256": "79f410fb86f8c85e52b4e5f6eb371b44998420dce3f4e218e6ef33ea4ac78bf3"
+  },
+  "outputs/field_amsterdamnight/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_amsterdamnight/tracking.json": {
+    "bytes": 153553,
+    "sha256": "0c53fd4abee8f018e9321e9b214e3c57381e8079e3938425153fe06d43d5ddef"
+  },
+  "outputs/field_amsterdamnight/tracks.csv": {
+    "bytes": 70273,
+    "sha256": "7703531f4fd7d386274f0fc763c1c3186db3294d28654877c18b985a21d4681c"
+  },
+  "outputs/field_amsterdamnight/trajectories_px.png": {
+    "bytes": 52526,
+    "sha256": "b79d726d18fa3eb9380e59191e5f80d06dc7cb57d644de0ccb26e8d917dbca3c"
+  },
+  "outputs/field_madrid/annotated.mp4": {
+    "bytes": 5094946,
+    "sha256": "372d85fe773547d5167158ef856aa455801a348818bd593a028a6399c098e9ed"
+  },
+  "outputs/field_madrid/configuration.json": {
+    "bytes": 626,
+    "sha256": "72180228eadf3c7b8112cd42ed5e171e2e4a3ae1e4969ff60a13442920e659c4"
+  },
+  "outputs/field_madrid/heatmap_px.png": {
+    "bytes": 38028,
+    "sha256": "56458e7d71e9a3f1d8cf03155fdafdc2ac17d4cfaab1d264dced96d67e93e27d"
+  },
+  "outputs/field_madrid/metadata.json": {
+    "bytes": 3446,
+    "sha256": "0d10b37f97ae48a5e46bb6bf867a32a15a708b4f055b762b2518556d158979c6"
+  },
+  "outputs/field_madrid/observations.csv": {
+    "bytes": 307679,
+    "sha256": "97662b1bdb1f8566747f76b42fffa2b3c70f5925ae8beea98a7970eae0c38af4"
+  },
+  "outputs/field_madrid/original.mp4": {
+    "bytes": 5562742,
+    "sha256": "5620a107d13bda759c8ed2ede2a7407dc49b79ec3ae62293c50d8b5734a32b91"
+  },
+  "outputs/field_madrid/player_metrics.csv": {
+    "bytes": 14188,
+    "sha256": "e5ce314723ac133afe001747bb84e4add54da105335bc236c47119fbb2ec6e2b"
+  },
+  "outputs/field_madrid/preview.jpg": {
+    "bytes": 86385,
+    "sha256": "0e411dafd5ea7501d6bac5ddd3dd1a58749dd7ac834a2f0728cb0d1e0245ff7e"
+  },
+  "outputs/field_madrid/processing.log": {
+    "bytes": 1114,
+    "sha256": "7aba23d46b2d19aa0e9cb9f5e760525cb2321ebde2d082f5abcc1e413a1b3bbe"
+  },
+  "outputs/field_madrid/quality.json": {
+    "bytes": 171,
+    "sha256": "ff61d6409008f2455c7df9142c87f8569e02f8b34c026b7ebed9b18c1cacdb60"
+  },
+  "outputs/field_madrid/report.html": {
+    "bytes": 427176,
+    "sha256": "b62daf8cdd124c6b7e345cb4df2b7ec7c1985b529e12ee8d671934ac9f660ee5"
+  },
+  "outputs/field_madrid/spacing_px.png": {
+    "bytes": 40302,
+    "sha256": "79cf475f23b3bdf7bde77ecc46b866f529b618ff3d1b3f1685179dddffdf1aa4"
+  },
+  "outputs/field_madrid/summary.pdf": {
+    "bytes": 298986,
+    "sha256": "eaa0301444581a5c906074702c3751ac1a2dd0c5ff51aad76e58823e7689d351"
+  },
+  "outputs/field_madrid/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_madrid/tracking.json": {
+    "bytes": 399345,
+    "sha256": "4dc0a693cd880c8de9e91a60535c10fa5ba50362366d336c71071973baf9da43"
+  },
+  "outputs/field_madrid/tracks.csv": {
+    "bytes": 184885,
+    "sha256": "9e29c12364457a4cc9af2ba5174d2770f01473da681d0feaa4c63891c88f453c"
+  },
+  "outputs/field_madrid/trajectories_px.png": {
+    "bytes": 127527,
+    "sha256": "8bee2e2bec6b51eb5a2b63303a11ae726587587a5d94d3bad5d50d408d1d226a"
+  },
+  "outputs/field_teamlate/annotated.mp4": {
+    "bytes": 4318023,
+    "sha256": "32313b9d9472505b8f988bcb1c834350a22b0053340ce554b338029727d19430"
+  },
+  "outputs/field_teamlate/configuration.json": {
+    "bytes": 638,
+    "sha256": "3485fb6f7af968b0c37260abfa77d4536b09fcf3f1c49c1c6aecf24e374d6cd7"
+  },
+  "outputs/field_teamlate/heatmap_px.png": {
+    "bytes": 34202,
+    "sha256": "747b80d5801ea0e02ad482bcd4d00f4063e1ce3e1a1378e498d796d56b6c130f"
+  },
+  "outputs/field_teamlate/metadata.json": {
+    "bytes": 3138,
+    "sha256": "7873ddd129525ceb8bafc9696a05a06d35e7d0ecfc164621cafa832ce4b8c136"
+  },
+  "outputs/field_teamlate/observations.csv": {
+    "bytes": 289184,
+    "sha256": "d26273eeb17338ea4b929c27c6d1235f5ad21a90329d0c24409191c421a2413f"
+  },
+  "outputs/field_teamlate/original.mp4": {
+    "bytes": 3619736,
+    "sha256": "684c5988219d93487e7c8d5d934ab913d14fe2ab5312794140227d03dcb34186"
+  },
+  "outputs/field_teamlate/player_metrics.csv": {
+    "bytes": 8146,
+    "sha256": "ee9e4bc9fb8a413e533db4ec77b16fab54914fb6faf20185e80960e4184307a2"
+  },
+  "outputs/field_teamlate/preview.jpg": {
+    "bytes": 541569,
+    "sha256": "8ece82d78caab438199869139d3a02f4d66ad4c4a9a13a6a0934b78f03602126"
+  },
+  "outputs/field_teamlate/processing.log": {
+    "bytes": 906,
+    "sha256": "cbf3d550d519a246961a604a340d643731a161776cfc2c431665f49c3c24d093"
+  },
+  "outputs/field_teamlate/quality.json": {
+    "bytes": 170,
+    "sha256": "4acbd7ea8a46f8910f5eabf49341b0d2115a6b264716f9ee97d9379e8fce9a4a"
+  },
+  "outputs/field_teamlate/report.html": {
+    "bytes": 895556,
+    "sha256": "90d257e80c3b55ef226e8760132c24493c13cc719ccfdef3bc06d89d37b9e31c"
+  },
+  "outputs/field_teamlate/spacing_px.png": {
+    "bytes": 41524,
+    "sha256": "60622bab3ddb3459600e7baad8eaf55e1d0ecdee42b78d8c8229f02f7591d035"
+  },
+  "outputs/field_teamlate/summary.pdf": {
+    "bytes": 744561,
+    "sha256": "9d673b60d23dc6b40bbf5d925e2cd6dbc67179022a9ffc00bacd1b8732682e9a"
+  },
+  "outputs/field_teamlate/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_teamlate/tracking.json": {
+    "bytes": 381711,
+    "sha256": "742c21a3a7a0d1ecdabe79a74845fed26a40c7f3ad66d5947c81bbc3364edc7e"
+  },
+  "outputs/field_teamlate/tracks.csv": {
+    "bytes": 165089,
+    "sha256": "0f6d42f414f49e02ef5cf73d225c042f49dde19b4f64c0959903d94f319eb21e"
+  },
+  "outputs/field_teamlate/trajectories_px.png": {
+    "bytes": 33047,
+    "sha256": "c0164e5bc0226a582e7afc259d5b0470deb93c5466fda364f49b4b03be46ed18"
+  },
+  "outputs/field_teamside/annotated.mp4": {
+    "bytes": 5279457,
+    "sha256": "7679bcfc91f6e7c642c656dbca927d32793213df6347e99f1bc6ad24edf89350"
+  },
+  "outputs/field_teamside/configuration.json": {
+    "bytes": 613,
+    "sha256": "6a4962e7f74cb9ca39fc47e3f07e59eab67dc9c04ebbdc9241c37d1bff310b29"
+  },
+  "outputs/field_teamside/heatmap_px.png": {
+    "bytes": 32009,
+    "sha256": "87a796a06739f607dbaf3c27d671e457898e7f8d94e45b3b412e70c77b92ccb4"
+  },
+  "outputs/field_teamside/metadata.json": {
+    "bytes": 3263,
+    "sha256": "621027fa3644600cae926834a2209f015c24e694da6f4fa9de5c5fc04b22fab0"
+  },
+  "outputs/field_teamside/observations.csv": {
+    "bytes": 571072,
+    "sha256": "879d1245fef91cd6c9edc0d5e68e5c6a289d2bdb9b7c4f54c84fb9dc51f16ed1"
+  },
+  "outputs/field_teamside/original.mp4": {
+    "bytes": 4182262,
+    "sha256": "6ebdf626c22b22c19f7fdaa0e3e83b249f0cda97f40833499db01d033a85fe1f"
+  },
+  "outputs/field_teamside/player_metrics.csv": {
+    "bytes": 9450,
+    "sha256": "4d1eb9186bc7027ab96cb15233442b54c5039e76dfd6e4d30f5dc208429eef1c"
+  },
+  "outputs/field_teamside/preview.jpg": {
+    "bytes": 515570,
+    "sha256": "b3b07166786e6258442841a9973375b3f4d639dc5bbea1eab7ecb27071a71aaf"
+  },
+  "outputs/field_teamside/processing.log": {
+    "bytes": 1023,
+    "sha256": "0ec31285b5453648fc96c6075ed3e2df6d216f4eb32f9f359b74a08400b9762f"
+  },
+  "outputs/field_teamside/quality.json": {
+    "bytes": 169,
+    "sha256": "c648baadc2658856efe96235f9b2372bdb9fd027ab1284faf948f2e006695318"
+  },
+  "outputs/field_teamside/report.html": {
+    "bytes": 859114,
+    "sha256": "bc8cdeec83e5b2e32df94b3fb1d515b5ed98c4d1e7211912967b5589f8ff815b"
+  },
+  "outputs/field_teamside/spacing_px.png": {
+    "bytes": 38598,
+    "sha256": "975d862cdc17c1d4e03e354db3b5c4690ecc251df33cc7c3af0d93734585390e"
+  },
+  "outputs/field_teamside/summary.pdf": {
+    "bytes": 712430,
+    "sha256": "886fd701379548ed3e8dda9a4f51373a3b54421a06ab9c163076d363f57d70de"
+  },
+  "outputs/field_teamside/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_teamside/tracking.json": {
+    "bytes": 741631,
+    "sha256": "3bc833b6128fafca3fec28349ab5abd31caab2ef326cc35119139146ff2830a2"
+  },
+  "outputs/field_teamside/tracks.csv": {
+    "bytes": 321738,
+    "sha256": "8e4fe92cb9a67a715527ea251c3b7f7bc1451f1bfaab052031187c213f1273b6"
+  },
+  "outputs/field_teamside/trajectories_px.png": {
+    "bytes": 35455,
+    "sha256": "640bd0317e147e24ac590b4eb9d4242b41160d843db552abfe9f4f443f2ce523"
+  },
+  "outputs/field_utrechtday/annotated.mp4": {
+    "bytes": 25080395,
+    "sha256": "23d75abbd50da5251ad6830ad77ad996eb856c5936c2c352f5ab2b6d01eb4114"
+  },
+  "outputs/field_utrechtday/configuration.json": {
+    "bytes": 653,
+    "sha256": "97131ff13e628a0cab8088038bb582cefb63c74887c60d03884bd1a824575d21"
+  },
+  "outputs/field_utrechtday/heatmap_px.png": {
+    "bytes": 40523,
+    "sha256": "05acda25830153772aa85fd3f81a0cca50d772e115a3eeade94f358528d9ae7f"
+  },
+  "outputs/field_utrechtday/metadata.json": {
+    "bytes": 3630,
+    "sha256": "61187c756c9f8c15e5f0b75c3980e3c606d42a4a440f9b0d866bc40fa71627d7"
+  },
+  "outputs/field_utrechtday/observations.csv": {
+    "bytes": 557365,
+    "sha256": "6ffd50ccbce9d74b4757799373ddafdc5d60c9be272fc8ab0fccb728d78e14e2"
+  },
+  "outputs/field_utrechtday/original.mp4": {
+    "bytes": 26041106,
+    "sha256": "b016723aa7ed331d5be44e95868af98f3e79234bddd557ae346e95a686ddcad2"
+  },
+  "outputs/field_utrechtday/player_metrics.csv": {
+    "bytes": 18984,
+    "sha256": "b8cab6a5f22b0624a18c6262ad8817e6f57507e2b6ee2a641423049cbcb09cc9"
+  },
+  "outputs/field_utrechtday/preview.jpg": {
+    "bytes": 375252,
+    "sha256": "0b05bdd4b0b562cb76502604b612e72c1955a5841a9b162f8fb37db249504ecc"
+  },
+  "outputs/field_utrechtday/processing.log": {
+    "bytes": 1263,
+    "sha256": "0ff9c4d6ba566e9f81e6d3332600ee23863d94088b56a0cc78fbe1db57238579"
+  },
+  "outputs/field_utrechtday/quality.json": {
+    "bytes": 167,
+    "sha256": "e708c0fd76e4fc78f1174e00242fcd8688bd28dab1e18e89162aed96effb611d"
+  },
+  "outputs/field_utrechtday/report.html": {
+    "bytes": 852430,
+    "sha256": "9afab03aa0ee15e3217092ce3c49a3bf0db5db9d2f85a43cd8e4a19597070d05"
+  },
+  "outputs/field_utrechtday/spacing_px.png": {
+    "bytes": 53635,
+    "sha256": "f6f024a8c9a4b7d1ad057a649eceb65ba87283d2d73d52d06f85b4c613feab5e"
+  },
+  "outputs/field_utrechtday/summary.pdf": {
+    "bytes": 634973,
+    "sha256": "dd8a6008d6e36d48ccf74cef699736266748119a430efabfe456ac8eda9895e6"
+  },
+  "outputs/field_utrechtday/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_utrechtday/tracking.json": {
+    "bytes": 713966,
+    "sha256": "307e80a908fec6e0f72e8e68955dcbb63210e3eb81382c5dc640b5f87d143415"
+  },
+  "outputs/field_utrechtday/tracks.csv": {
+    "bytes": 326743,
+    "sha256": "433aa0d7ba7ff3c834492a967763f719228ad7f87d3b2c41edb5d9a695bba52f"
+  },
+  "outputs/field_utrechtday/trajectories_px.png": {
+    "bytes": 132268,
+    "sha256": "4dbe6fd9d23fc17de70d07ac2f3b369f2bba372e4cf5eb7d1e6118303da518bb"
+  },
+  "outputs/field_warmup/annotated.mp4": {
+    "bytes": 4323448,
+    "sha256": "f732c8d272b0f185f6fb30e8cfeb82a4cab28e64340702ef544ae80d43397be7"
+  },
+  "outputs/field_warmup/configuration.json": {
+    "bytes": 649,
+    "sha256": "273692f63145c6d542f44813f333b6bec49908a12bb5f12623a3ed51b7dfe684"
+  },
+  "outputs/field_warmup/heatmap_px.png": {
+    "bytes": 36926,
+    "sha256": "284257fcc3fce31a64d76dab076d1ab531cb07d8862a7bc68184b77b9676aa56"
+  },
+  "outputs/field_warmup/metadata.json": {
+    "bytes": 3599,
+    "sha256": "2c2688225e6484db79f3e844343417cfc2bf5e6cd232c1fe1af8205557cdb87f"
+  },
+  "outputs/field_warmup/observations.csv": {
+    "bytes": 257710,
+    "sha256": "0fc630dd0f308503e2a4265f8d26f4393167e0adc020fa7dc9f64997a015ed87"
+  },
+  "outputs/field_warmup/original.mp4": {
+    "bytes": 4588271,
+    "sha256": "8c5ec4aa3d5be3438cfdab66af9ded0aa56707dc5424e1392f9bd3212832adf1"
+  },
+  "outputs/field_warmup/player_metrics.csv": {
+    "bytes": 6602,
+    "sha256": "8333e23da0ca613dc4d6aa30b792dd0a55a6546e5a1271899e20eda4365e41e0"
+  },
+  "outputs/field_warmup/preview.jpg": {
+    "bytes": 82546,
+    "sha256": "fd222e76842fece1bb7920193ebad142ad50e4e66819dce47097ab4ad6027077"
+  },
+  "outputs/field_warmup/processing.log": {
+    "bytes": 1238,
+    "sha256": "7bc41ca394e2b653d4067b688dcdba0fe1e9d8104a4cb7fdb7c073510beac322"
+  },
+  "outputs/field_warmup/quality.json": {
+    "bytes": 169,
+    "sha256": "c1058d1bb48ac54c42f077184014afe49848ab7e8cca96a0a8ad37b20db41f2b"
+  },
+  "outputs/field_warmup/report.html": {
+    "bytes": 349981,
+    "sha256": "f69237546fa087afd9682c547ac44d14d1805f59d72d8d7b7150188ea8e679e2"
+  },
+  "outputs/field_warmup/spacing_px.png": {
+    "bytes": 33726,
+    "sha256": "59202f285b90e1444e381fb1c63e49ac6709dc1963821649944f00eebf04780b"
+  },
+  "outputs/field_warmup/summary.pdf": {
+    "bytes": 233807,
+    "sha256": "01494714d0b83cf8ff797776745a074d54426048f6a15da22237953b9ea040a3"
+  },
+  "outputs/field_warmup/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/field_warmup/tracking.json": {
+    "bytes": 328034,
+    "sha256": "cf8abe4672c959c265d5a264dbbbd1e685200bac3425eddfc2559f359ae77711"
+  },
+  "outputs/field_warmup/tracks.csv": {
+    "bytes": 151759,
+    "sha256": "64166bac8b18fb94dc8213189ec8d42be79c6d346afe6258570deb40fbddc24f"
+  },
+  "outputs/field_warmup/trajectories_px.png": {
+    "bytes": 95767,
+    "sha256": "2f42e318e7d858eaa8a1f38e2a80b3a18edca41447bd128f99183b976658c701"
+  },
+  "outputs/synthetic_fixture/heatmap_m.png": {
+    "bytes": 31606,
+    "sha256": "ab73b66050080dda219059bfdfcd60e8af89ab20678e9af81c93b0fce9d776c8"
+  },
+  "outputs/synthetic_fixture/heatmap_px.png": {
+    "bytes": 34054,
+    "sha256": "be1e293a49e0684b4c914fbb8ce89cbeb4d77e25a43abe9dd678c69f05eb2e74"
+  },
+  "outputs/synthetic_fixture/metadata.json": {
+    "bytes": 940,
+    "sha256": "b653e5db973f5092d41064ccef0ef985905fc1e764f9b4a7ffa9ff15f60a78b5"
+  },
+  "outputs/synthetic_fixture/observations.csv": {
+    "bytes": 107079,
+    "sha256": "d1e1f308f6b37b225ce21dc4fb661a1a705b78d68c5d071951c172a2b5778905"
+  },
+  "outputs/synthetic_fixture/player_metrics.csv": {
+    "bytes": 1124,
+    "sha256": "30215810fb1613eafce8f5c07898732b30df42e5acd288ee4ff8858edbebb6e8"
+  },
+  "outputs/synthetic_fixture/processing.log": {
+    "bytes": 190,
+    "sha256": "495b7d052d1d79d6b1151e093b99d1773e95b7b893ed23d674451913c83787e6"
+  },
+  "outputs/synthetic_fixture/report.html": {
+    "bytes": 214636,
+    "sha256": "91eced8dd849b4b742e79fde942f87c35e1cbc3d2263d0e733a044d919dd6f6b"
+  },
+  "outputs/synthetic_fixture/spacing_m.png": {
+    "bytes": 25670,
+    "sha256": "704fb800b1c1028911471266a71c4302196319fd89eb4b72d2536e8fbf173279"
+  },
+  "outputs/synthetic_fixture/spacing_px.png": {
+    "bytes": 28381,
+    "sha256": "b1be50355a68bae611fc766b6b9eb721200547ae4e90e73191eba11322466a65"
+  },
+  "outputs/synthetic_fixture/team_metrics.csv": {
+    "bytes": 9460,
+    "sha256": "936aaf1b87322546e183b0b344e312f4cc913606fab7b3b8f6c8361efd84cce5"
+  },
+  "outputs/synthetic_fixture/tracks.csv": {
+    "bytes": 19244,
+    "sha256": "3fbb32d1dd3b741957cd6fd4edce3a4eea211c2803b75ad893fa90878cd812cd"
+  },
+  "outputs/synthetic_fixture/trajectories_m.png": {
+    "bytes": 17350,
+    "sha256": "3a630b9b02bb30d806e904dc8331ad24ba037368e33720b38e2440583e54f73a"
+  },
+  "outputs/synthetic_fixture/trajectories_px.png": {
+    "bytes": 20404,
+    "sha256": "dd60620db1a39abd86be760717dd318cfd12f408d242aaac42cdb8c79c093141"
+  },
+  "outputs/v2_ground/annotated.mp4": {
+    "bytes": 4363111,
+    "sha256": "22d8629bde39ca1d74961da210a5d921edcd401395ead2e476c2c34117ec11dc"
+  },
+  "outputs/v2_ground/configuration.json": {
+    "bytes": 628,
+    "sha256": "a8cef35655e116d454f4f9790cc215135db9bc4a1ec61cec04db02750506a9e1"
+  },
+  "outputs/v2_ground/heatmap_px.png": {
+    "bytes": 39065,
+    "sha256": "2155adb2b3bb325047963949e608e8b8dfa08bb48953daefc206f2f3b4633fe1"
+  },
+  "outputs/v2_ground/metadata.json": {
+    "bytes": 3108,
+    "sha256": "df8852b3b78109f202d5ef657e1d0b7a9a86ecc2cb6efb614cc37b59d63dcd8f"
+  },
+  "outputs/v2_ground/observations.csv": {
+    "bytes": 723458,
+    "sha256": "ac30325e7662a96d64c71ce6c6ca7010d96072858b494eefce7c2f8124ac3180"
+  },
+  "outputs/v2_ground/original.mp4": {
+    "bytes": 5399166,
+    "sha256": "001008743cd620f86f86adf749976cfe86b8735f9e4b0bb83b44a505377529be"
+  },
+  "outputs/v2_ground/player_metrics.csv": {
+    "bytes": 8389,
+    "sha256": "6cbb50503835d1c0e8eaba93b094cbc6f07a4c215d56d6ca15ab0add4e43f231"
+  },
+  "outputs/v2_ground/preview.jpg": {
+    "bytes": 208811,
+    "sha256": "c21342aa3f6f77b7411babc34d3ca518887de650f095f01a06ce154a6814207a"
+  },
+  "outputs/v2_ground/processing.log": {
+    "bytes": 898,
+    "sha256": "d24f47842abcad52e0c0f20db409f21ae306f6607258973ffda9530cf5399c26"
+  },
+  "outputs/v2_ground/quality.json": {
+    "bytes": 169,
+    "sha256": "ae849f46d58163e13990e13974025cd61a3879925610843cbb1d888771852046"
+  },
+  "outputs/v2_ground/report.html": {
+    "bytes": 680813,
+    "sha256": "cf334d0cac8473ac20778eb67229207b34dd882c12d6a8dfd815fcf6a2e8585d"
+  },
+  "outputs/v2_ground/spacing_px.png": {
+    "bytes": 45381,
+    "sha256": "be6ef9f006ded7f05f632fa552978d5ff94620dfb6e94f376bd3f040e693e7cb"
+  },
+  "outputs/v2_ground/summary.pdf": {
+    "bytes": 511174,
+    "sha256": "991dc42664dccb6257c20bf4e179a2b1e4f59d9582898b609a02e9c68e15311e"
+  },
+  "outputs/v2_ground/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/v2_ground/tracking.json": {
+    "bytes": 908216,
+    "sha256": "4b386b740c1a928b25ba9ade63c7e738dd669f452515e5023ae94e6e95d1089e"
+  },
+  "outputs/v2_ground/tracks.csv": {
+    "bytes": 415044,
+    "sha256": "75388e9d06081a79dcf47716623b7e3b748c57f620efc1562ba3d39d311ce7b9"
+  },
+  "outputs/v2_ground/trajectories_px.png": {
+    "bytes": 200194,
+    "sha256": "b4f18f07f2d02c79b895b6946063a2b1b214dbf1370b60883f153f3d937f04c3"
+  },
+  "outputs/v2_overhead/annotated.mp4": {
+    "bytes": 4033966,
+    "sha256": "53322a7194ac3e546a03d9645456e02c8ed061d6ce8e5f7fd00b0a8841ee1a3b"
+  },
+  "outputs/v2_overhead/configuration.json": {
+    "bytes": 1459,
+    "sha256": "4d87a6696d8f7b14df83668f95164f4b8f93c720bd027c6960f8acb1a05e514f"
+  },
+  "outputs/v2_overhead/heatmap_normalized.png": {
+    "bytes": 36071,
+    "sha256": "47dfc606ea5b3a44f7c7d31bcdc6439e1be71a57ae04b4204a41b2d5619ee95e"
+  },
+  "outputs/v2_overhead/heatmap_px.png": {
+    "bytes": 32619,
+    "sha256": "69a6c0f25d3ae42db18d45cf2ed7be60de6b0f19261eb83c7686ef40fc9fa62c"
+  },
+  "outputs/v2_overhead/metadata.json": {
+    "bytes": 3672,
+    "sha256": "358736064e3f81c0d4c1754a503c1a932f523324539e68ee1611c063fce12d98"
+  },
+  "outputs/v2_overhead/observations.csv": {
+    "bytes": 449342,
+    "sha256": "b1298be3462426691c45af8aec01206a3b5b831d8d64857af46a8bce8b99b949"
+  },
+  "outputs/v2_overhead/original.mp4": {
+    "bytes": 4902273,
+    "sha256": "8ddb24230f151318a08e563581a8b7beb1d90875169b42dc551bdc7760c7ab18"
+  },
+  "outputs/v2_overhead/player_metrics.csv": {
+    "bytes": 6935,
+    "sha256": "843d9ae6df9dc6d06a3f3ce52a8d6588bedb27cffd3785b40934f93cd6809a0c"
+  },
+  "outputs/v2_overhead/preview.jpg": {
+    "bytes": 351073,
+    "sha256": "6101cf1e7c43fddd7842598bb770ac32de8a5ca9c1c39ce4751e0feabf444dde"
+  },
+  "outputs/v2_overhead/processing.log": {
+    "bytes": 562,
+    "sha256": "2a685b5c3c3696f82a5a82b43fb8058f6e49dd8ec2e28671c278287d77c0deb1"
+  },
+  "outputs/v2_overhead/quality.json": {
+    "bytes": 169,
+    "sha256": "aadcc7fd0078bb3369a8e6a8225a559bde482602226db4d4255af664f8f2ca21"
+  },
+  "outputs/v2_overhead/report.html": {
+    "bytes": 762118,
+    "sha256": "cca63c3b5410dc6547831c5c20798c9ae4e3d544b8fdd96799d78c373d2d99c2"
+  },
+  "outputs/v2_overhead/spacing_normalized.png": {
+    "bytes": 34443,
+    "sha256": "00d1a5f7009b5fc561889bb42f4037b6d375d475268ad4b24eca175d53f691e1"
+  },
+  "outputs/v2_overhead/spacing_px.png": {
+    "bytes": 35713,
+    "sha256": "65568c24a89784bb2a6d4de84197ccdaf3c2684d37187db4be2ab443c60bf5af"
+  },
+  "outputs/v2_overhead/summary.pdf": {
+    "bytes": 509324,
+    "sha256": "86f4fb1ac46e3c7e2005edecd01aa22ee069522f4db2e36797a2997610ff8f56"
+  },
+  "outputs/v2_overhead/team_metrics.csv": {
+    "bytes": 20043,
+    "sha256": "09ddd710253f77457d98a5e066efb93f0e6a64682d7d501118d65594b0d4201f"
+  },
+  "outputs/v2_overhead/tracking.json": {
+    "bytes": 277301,
+    "sha256": "bb6a6317e169fe11286951e73bc9117410bc5df653f4bf63b806838ec93eddac"
+  },
+  "outputs/v2_overhead/tracks.csv": {
+    "bytes": 142140,
+    "sha256": "f94d60ff4f187bc583424766bbc7cc15279d2af4fe9afb763b3efe6a33330202"
+  },
+  "outputs/v2_overhead/trajectories_normalized.png": {
+    "bytes": 33918,
+    "sha256": "3053cb3ca6f14f727710cbb5f9236bc400e72d6f4b416f809f2acc8e9dd3ad5f"
+  },
+  "outputs/v2_overhead/trajectories_px.png": {
+    "bytes": 28879,
+    "sha256": "7cd4b5afd31a93684e282aa0d4cc04f85da853976bf6fd599259c8029157327b"
+  },
+  "outputs/v2_practice/annotated.mp4": {
+    "bytes": 4321825,
+    "sha256": "1afe57af4a196b74fbfb2ee7e9a3b6d209b9a1932caf4885b645c62ff86df8e0"
+  },
+  "outputs/v2_practice/configuration.json": {
+    "bytes": 628,
+    "sha256": "69dd725c228c58f4aff167e53e830602ec37d3411843c883c4b1941ca66ba6c9"
+  },
+  "outputs/v2_practice/heatmap_px.png": {
+    "bytes": 33865,
+    "sha256": "4edf780eaef8b7cda6399462f0225d5a9f875d903d54d0d3791d0b04ee7ce98e"
+  },
+  "outputs/v2_practice/metadata.json": {
+    "bytes": 3105,
+    "sha256": "5e3b2d53928581edc86ded3bb58eade9c8d6544d7e9e8deb6c34bf43a8aee33f"
+  },
+  "outputs/v2_practice/observations.csv": {
+    "bytes": 514224,
+    "sha256": "500ca7aa7db29aaaeb2b74a54d7b8566ee648f2efb3f545acaf83ddf7175fe05"
+  },
+  "outputs/v2_practice/original.mp4": {
+    "bytes": 5789936,
+    "sha256": "8d92d09b6f9a8e4ffdf18f6de53c8c936dd56b10254fdda16a615b630f8e9a1b"
+  },
+  "outputs/v2_practice/player_metrics.csv": {
+    "bytes": 3479,
+    "sha256": "7da1cb7394e83ee7d5eaf8e12294154299b147c85290aa709350c035336eb8d7"
+  },
+  "outputs/v2_practice/preview.jpg": {
+    "bytes": 215558,
+    "sha256": "dacea80d3d33e88d15e292f5976926288ca3fb72f733f1987a29677fa164d455"
+  },
+  "outputs/v2_practice/processing.log": {
+    "bytes": 925,
+    "sha256": "d5dfb61944ce5999c420afd6d257152a682712e6c779eb34f810d65f1bd1d3b0"
+  },
+  "outputs/v2_practice/quality.json": {
+    "bytes": 169,
+    "sha256": "756e9f65a363dcc80659f914c975803910a84dc6537b3fd7acae06fd27de77ff"
+  },
+  "outputs/v2_practice/report.html": {
+    "bytes": 524965,
+    "sha256": "8d6dfcb4a3e64259b4523c6d5f719abc3c192e7f18b55d1b4ea4a28ef1cdbdce"
+  },
+  "outputs/v2_practice/spacing_px.png": {
+    "bytes": 36120,
+    "sha256": "cb2c945622763f107ba0265e750e283633a4b4313cb246fcb95f76edd5b76e4c"
+  },
+  "outputs/v2_practice/summary.pdf": {
+    "bytes": 402837,
+    "sha256": "8fa99e5c0fb85cd7fc6f926cf866b88bba224f1f3216ec931c9755d4001eda3e"
+  },
+  "outputs/v2_practice/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/v2_practice/tracking.json": {
+    "bytes": 653920,
+    "sha256": "e10f161127b93590888dedbd5793a3e40295cbaac691823319357fd9919fba6f"
+  },
+  "outputs/v2_practice/tracks.csv": {
+    "bytes": 290389,
+    "sha256": "b1a1310dc480ded727f4b208df4cb9390d61d37c2c5d4235ba0e8d495fb5e6a7"
+  },
+  "outputs/v2_practice/trajectories_px.png": {
+    "bytes": 98874,
+    "sha256": "a2c185f54bb634aadd525878214224ed5aedc2de071f52951d4395eebcdf23a9"
+  },
+  "outputs/v2_shooting/annotated.mp4": {
+    "bytes": 6353429,
+    "sha256": "b778eacf2920493a157ca0f32206953607c1efbb3e2cc5a165ea301fc0624526"
+  },
+  "outputs/v2_shooting/configuration.json": {
+    "bytes": 629,
+    "sha256": "3bf03700f72c4fafd1f67760a3b1debbb2ebfeefcf0da47231fc425884e6d27f"
+  },
+  "outputs/v2_shooting/heatmap_px.png": {
+    "bytes": 37602,
+    "sha256": "680e24eff62f144874a0eaf44376047c6815737a727b49101e80e0bb01d918c7"
+  },
+  "outputs/v2_shooting/metadata.json": {
+    "bytes": 3239,
+    "sha256": "5f9436b44d03885644994282e52defbda540cf3e887c8ee3095a53a0f70a3beb"
+  },
+  "outputs/v2_shooting/observations.csv": {
+    "bytes": 1475004,
+    "sha256": "9d4e9c0597ab1442ad0bfd1a6e3ddd1d2aa828b2a7ea0029c5b25a87bf97f7e7"
+  },
+  "outputs/v2_shooting/original.mp4": {
+    "bytes": 8327209,
+    "sha256": "a0ecf8b1846671cba5a2a780271667530985cae86b84dfeb5aeb5bfb33318993"
+  },
+  "outputs/v2_shooting/player_metrics.csv": {
+    "bytes": 6306,
+    "sha256": "8cf3ac52e6f2fa7028df2fbce5326886f2bac6207f341c023086f7527ff56e10"
+  },
+  "outputs/v2_shooting/preview.jpg": {
+    "bytes": 338736,
+    "sha256": "77d3a084495192fa951ab3d29732a2c6285a1d51ab2f3f57adc1b0c404ed78a0"
+  },
+  "outputs/v2_shooting/processing.log": {
+    "bytes": 870,
+    "sha256": "eb8c823e322742dac70a09d85703f4e84efbe066cc7d507020dfa2e80e07bf8e"
+  },
+  "outputs/v2_shooting/quality.json": {
+    "bytes": 169,
+    "sha256": "87e52a49277971c8bf86618017016ed2289a64c4ca52ec34b61310ba3f90b6b2"
+  },
+  "outputs/v2_shooting/report.html": {
+    "bytes": 686456,
+    "sha256": "b78fcc226a3eeda4d2ac5f134963506e2d641142dd410657fe4f91e261398102"
+  },
+  "outputs/v2_shooting/spacing_px.png": {
+    "bytes": 55318,
+    "sha256": "ea4c094064f44a2b78c73772fc355744909f15ac6f46448fdd12e22b7ed7fb2b"
+  },
+  "outputs/v2_shooting/summary.pdf": {
+    "bytes": 527259,
+    "sha256": "5d02fdea849410a6c9918c28b65b29a00e6e9902db71957cb87015c255444d0e"
+  },
+  "outputs/v2_shooting/team_metrics.csv": {
+    "bytes": 20336,
+    "sha256": "f793ff5a52f902578bbddbac5321f4189e5a662efe69ddad7a681077cc9ec6fc"
+  },
+  "outputs/v2_shooting/tracking.json": {
+    "bytes": 1726141,
+    "sha256": "e3244d09a4a602a810519cdf85f0be41f6ee51448a2e5e20e02756b4dd16246b"
+  },
+  "outputs/v2_shooting/tracks.csv": {
+    "bytes": 738458,
+    "sha256": "2217c8d2f7c414940ca69925836dff0762ec7f7c5592c790a3b4f1ff51e1dd85"
+  },
+  "outputs/v2_shooting/trajectories_px.png": {
+    "bytes": 68217,
+    "sha256": "2fc70cd699d7b403465c63716454fe4c580f7cd32834b5c847f51c1c4d0d4e94"
+  },
+  "outputs/v2_stands/annotated.mp4": {
+    "bytes": 9315429,
+    "sha256": "80e77d358293831aa968589bb99d9395f6a97fade496814ba6becd4281a9a03b"
+  },
+  "outputs/v2_stands/configuration.json": {
+    "bytes": 627,
+    "sha256": "74c508501f6099b5903852a987438138eb64b78557a86df5dae6b7c44aa112f1"
+  },
+  "outputs/v2_stands/heatmap_px.png": {
+    "bytes": 35522,
+    "sha256": "dab990de8f5592a93b9f201c822ef36ff30ffc0f4cd59e1b48e5a0df0a7cf8c1"
+  },
+  "outputs/v2_stands/metadata.json": {
+    "bytes": 4969,
+    "sha256": "a43fdeb86dc5d67cb0921a5fbd409c3b4ab382733cd4025ad4dda579192271d1"
+  },
+  "outputs/v2_stands/observations.csv": {
+    "bytes": 1233315,
+    "sha256": "b155e2967d3427c3442999d17aa666fabd8342ff12181b657622da9958015383"
+  },
+  "outputs/v2_stands/original.mp4": {
+    "bytes": 11268494,
+    "sha256": "4092929b79e0a1601f1de9967b8e898d6ddeec60d6cc3891b667123c40dd5466"
+  },
+  "outputs/v2_stands/player_metrics.csv": {
+    "bytes": 11725,
+    "sha256": "8d4c1533010ce0fb60cc4522328b42386438fbf87310355260644af68c6d1ab8"
+  },
+  "outputs/v2_stands/preview.jpg": {
+    "bytes": 122595,
+    "sha256": "64c1438563da86b035e5c074cd3548f1c4e06e1249369b6ea8b69ddb3d88720a"
+  },
+  "outputs/v2_stands/processing.log": {
+    "bytes": 2432,
+    "sha256": "100cb9d8dddb70271af7f26abb07a7619bd97063bf605268fc6a2c1fce77ba7f"
+  },
+  "outputs/v2_stands/quality.json": {
+    "bytes": 170,
+    "sha256": "c141cbfb73e4c491f82cfa8a745a2de103f693015f390c121312dbe43a7f483f"
+  },
+  "outputs/v2_stands/report.html": {
+    "bytes": 641876,
+    "sha256": "361e46308c49ddb6e9297e33a15528fc8a5a1afe2204fcb18a562769258f34bc"
+  },
+  "outputs/v2_stands/spacing_px.png": {
+    "bytes": 43823,
+    "sha256": "bdd84b39ad2be4a9e66dfa55034d6ac91bcc72cedbfd9356eecbd2bd7cec99c7"
+  },
+  "outputs/v2_stands/summary.pdf": {
+    "bytes": 430201,
+    "sha256": "9f0b10b5f069584cde2802f3dd728070fcb1003d6b138b64248d03f5c378309c"
+  },
+  "outputs/v2_stands/team_metrics.csv": {
+    "bytes": 35816,
+    "sha256": "946a2e1f95e18bb6b972d5f1e3cf25426dab81f33bb561fa10f217445ed7164c"
+  },
+  "outputs/v2_stands/tracking.json": {
+    "bytes": 1551905,
+    "sha256": "0f71815f9b501a59bc214f1905cd6ce333c05ccc8ce32301d97b5e33204e4c8c"
+  },
+  "outputs/v2_stands/tracks.csv": {
+    "bytes": 682935,
+    "sha256": "3c453e065430bfca5d1351443028fbffda709cc3036f35ebe70d16e0f184fc9b"
+  },
+  "outputs/v2_stands/trajectories_px.png": {
+    "bytes": 250552,
+    "sha256": "96aa8dda5daadc5da0d9214109af8f1bf3d928a5c6bcb932c4904884ba676eb2"
+  },
+  "outputs/v2_touch/annotated.mp4": {
+    "bytes": 2918383,
+    "sha256": "7b85d7fe97938c302e586d779314a163ba4375ab6ac0c6faa8b73ed84c9f3921"
+  },
+  "outputs/v2_touch/configuration.json": {
+    "bytes": 626,
+    "sha256": "bfd1368d3ff290efe69ed01abc6f02640e468be3a9215f0f503b335b0ae3b142"
+  },
+  "outputs/v2_touch/heatmap_px.png": {
+    "bytes": 37947,
+    "sha256": "0efff51a1b4414abb5e4bbaac7698c6f201652f0a7a282af36792e342e57e6f8"
+  },
+  "outputs/v2_touch/metadata.json": {
+    "bytes": 3075,
+    "sha256": "824b87455d49d033afdb51bc48e67afac3c9b55056ddb15b33d8f6d279ae628f"
+  },
+  "outputs/v2_touch/observations.csv": {
+    "bytes": 155207,
+    "sha256": "6973cdfa44a48bb925e5cf4b4cfe479f0600fd77c0a57f0fedef27f999bd93eb"
+  },
+  "outputs/v2_touch/original.mp4": {
+    "bytes": 3777337,
+    "sha256": "459240f06ce67f94846cd24a09d1f9c3c1ce07854778894561e2994692cb8259"
+  },
+  "outputs/v2_touch/player_metrics.csv": {
+    "bytes": 2088,
+    "sha256": "a3e24fa5357154ffe897b28b34a8c092632bf123d450ea1413e0d903bfb94453"
+  },
+  "outputs/v2_touch/preview.jpg": {
+    "bytes": 149930,
+    "sha256": "a31fe4c08cc2e4011c414ae0b86eb706abc1b86d1aec5caa1d0c8d44b7d729b9"
+  },
+  "outputs/v2_touch/processing.log": {
+    "bytes": 850,
+    "sha256": "c47f67319c70b176ab99594e357e8efa16aa3c7c6f4b0ab2260b8972d7905e3f"
+  },
+  "outputs/v2_touch/quality.json": {
+    "bytes": 169,
+    "sha256": "52834f18e66aa8eb8d620b60206b022351cfe52dcd803dee147d366c365247fe"
+  },
+  "outputs/v2_touch/report.html": {
+    "bytes": 423714,
+    "sha256": "9baa534f5aa5c1555b9c45ea275fc0b03187b8eedd49cd8e179058ed7cd551e2"
+  },
+  "outputs/v2_touch/spacing_px.png": {
+    "bytes": 30652,
+    "sha256": "20cfb4e4e02af0973b69fe1e8365287ae76fa4efbae014d7ef234e1e982a0393"
+  },
+  "outputs/v2_touch/summary.pdf": {
+    "bytes": 317028,
+    "sha256": "28561af150ddc9c9bc204c46eb458586d720ba40eb010b07acdbcf44cee1ef85"
+  },
+  "outputs/v2_touch/team_metrics.csv": {
+    "bytes": 102,
+    "sha256": "0b2c0ec063d7b55297c86c1424103e57f46d79e2a5a2a7ad1852244c0b3bc35f"
+  },
+  "outputs/v2_touch/tracking.json": {
+    "bytes": 197874,
+    "sha256": "99bf9d32adc9ba022b679a58f39f0df2105410a0c493a0e7fe6de49e58584823"
+  },
+  "outputs/v2_touch/tracks.csv": {
+    "bytes": 87589,
+    "sha256": "c95bb2668e680d851f603fd801e5edc2eff6ab90d6ed5b06c03ec0fd21eac9ae"
+  },
+  "outputs/v2_touch/trajectories_px.png": {
+    "bytes": 86557,
+    "sha256": "1280043674e745239e2b1fa6d2d9ba9f1e302c895103352679e5ef52a4b2612c"
+  },
+  "web/data/ajax23.exports.js": {
+    "bytes": 1742789,
+    "sha256": "eb936f791bd972478020f0b0bb804e66f4b75246c866d1598b6152f6bac7e4f5"
+  },
+  "web/data/ajax23.jpg": {
+    "bytes": 35754,
+    "sha256": "90146e2002d80a2a2dedff3b5adb4eb90ad490c72df172d58c1f1a053d3caa3f"
+  },
+  "web/data/ajax23.js": {
+    "bytes": 315003,
+    "sha256": "843de2013f1f7aeea925b8ab7e7a10975014bfa5caa1612b8872fd832b2e48ca"
+  },
+  "web/data/ajax24.exports.js": {
+    "bytes": 1278021,
+    "sha256": "919c21d1c308bf3bb3513983208efd08d26286f93cc633b4a88451d2e6830cf2"
+  },
+  "web/data/ajax24.jpg": {
+    "bytes": 32614,
+    "sha256": "667ebe079241f1c876976751a7ba655e479bd1fcfb3df510842dc37258e586a0"
+  },
+  "web/data/ajax24.js": {
+    "bytes": 128926,
+    "sha256": "8b8d948ca3893c5979fa50d3d82b9892c040af2fd3a61cefaf75cf7aa268c788"
+  },
+  "web/data/ajax25.exports.js": {
+    "bytes": 1494453,
+    "sha256": "956ab97a2e321ae167f18336de7af457becd59f4247f19002fc25ac98b6a95ea"
+  },
+  "web/data/ajax25.jpg": {
+    "bytes": 33127,
+    "sha256": "b0c91db1cc66e96e3fbea0239635ebc948a4bbb870e935e5830da85c0a027364"
+  },
+  "web/data/ajax25.js": {
+    "bytes": 248253,
+    "sha256": "e95601309c685ac93d175375b2f67f12c10e19d4305a7d4c0df5048358793e79"
+  },
+  "web/data/amsterdamnight.exports.js": {
+    "bytes": 1703957,
+    "sha256": "0bbcdd4f716329e58c8921632872d068c501300bf80d7f717e3b06ae01e2bf0d"
+  },
+  "web/data/amsterdamnight.jpg": {
+    "bytes": 30007,
+    "sha256": "abd7ed4565f4de9a5c5e82ecfb06faede113c666525d10dc14e237d609b68833"
+  },
+  "web/data/amsterdamnight.js": {
+    "bytes": 60185,
+    "sha256": "8cb856657ccedd18356175cf57708c3a2cbaaed4a0e2df565df68fb21dfeade1"
+  },
+  "web/data/experiments.exports.js": {
+    "bytes": 116503,
+    "sha256": "4f62ef04fe61972f5f7dd8a5048ae54c4d6a2f7f842b196e5550f2445fbc6742"
+  },
+  "web/data/field-eval.js": {
+    "bytes": 543,
+    "sha256": "52bae798f4c0503f650f36a73e66bc430d214f9811bd6f4f3dc83cc81b01b309"
+  },
+  "web/data/field-examples.js": {
+    "bytes": 247,
+    "sha256": "52d06e9f14648e08f367c49e53edc8877860497a1378a16a1f7a5ba07d2ec29e"
+  },
+  "web/data/field-grass.js": {
+    "bytes": 875,
+    "sha256": "1c837d6a064bbe07d77ff490e3745812c0b398e9547d5257b6978a2698cd93e3"
+  },
+  "web/data/field-pairs.js": {
+    "bytes": 1263,
+    "sha256": "07458725efa2542ec7a5b02521830801cce52c65a2707658713790453b526102"
+  },
+  "web/data/field-timing.js": {
+    "bytes": 752,
+    "sha256": "834fdc1dc1275ee929f35319f2a01ca978c040bb4e62b90c69ab709afa5ec531"
+  },
+  "web/data/fixture.exports.js": {
+    "bytes": 392562,
+    "sha256": "fdddd5e5441929b51f5e7f965e0fff7c6080a1b4cfaeabbb8b44bd31497d09dd"
+  },
+  "web/data/fixture.js": {
+    "bytes": 19792,
+    "sha256": "134aea22df8726e0929c22344fdf037c8dffff1bb23796613c12438c3b204bde"
+  },
+  "web/data/ground.exports.js": {
+    "bytes": 2192785,
+    "sha256": "850a7d2f5664b0db1af8c7f9d49a9f727001b9d75861420bfffb413273797631"
+  },
+  "web/data/ground.jpg": {
+    "bytes": 13980,
+    "sha256": "876ab83159f856c162120215b15b0495dd1f012252e67db1bc7c530c3b6f0803"
+  },
+  "web/data/ground.js": {
+    "bytes": 361763,
+    "sha256": "83e244fa711e2564ea723ea3737d9b1ac6e63f5ed062a206db07ad069a40ac57"
+  },
+  "web/data/index.js": {
+    "bytes": 20936,
+    "sha256": "bcecce1c54232eb1d06967168109f36712becedf5f4f3943540b65e9fc9aaa05"
+  },
+  "web/data/madrid.exports.js": {
+    "bytes": 1249889,
+    "sha256": "1a29e0b7df921b537222c6ffaf55efbcb3fdf1fbf4be38a7f9f2198ff452de72"
+  },
+  "web/data/madrid.jpg": {
+    "bytes": 22157,
+    "sha256": "f14d3aa3f419503a3506e6f138f67e944c0dd845bb57bfa7294cdab6a31c63d5"
+  },
+  "web/data/madrid.js": {
+    "bytes": 154284,
+    "sha256": "ec47f1da86726542bcced9442788bbd090a6f4b0a09c6a07ec6ddf95364c01a0"
+  },
+  "web/data/overhead.exports.js": {
+    "bytes": 1839744,
+    "sha256": "6511f9a7701742bc7c5f97cbe760787b46bd98cc7cb3d1c0d4b483e6b46e8afe"
+  },
+  "web/data/overhead.jpg": {
+    "bytes": 31650,
+    "sha256": "8635557886b2d1ff47572b896747b41dc75d7a8f316c321c6e6812c60808afaa"
+  },
+  "web/data/overhead.js": {
+    "bytes": 112158,
+    "sha256": "e1911c717985e0a0e0e522e378b6907190058b682b257e196d5920e7b962b8d9"
+  },
+  "web/data/practice.exports.js": {
+    "bytes": 1609367,
+    "sha256": "d69a57731ed95793b09855aebe331a3f5e9b1acc1f707a65d55e376816ff9db9"
+  },
+  "web/data/practice.jpg": {
+    "bytes": 35456,
+    "sha256": "f17cf8dc573c3a49a506a68fc5874954d34abe94259878251984ae5e82db5656"
+  },
+  "web/data/practice.js": {
+    "bytes": 250333,
+    "sha256": "1ee82d809f00b10acdea76f13a2568210412730de6fb0daf9bae763a4e9195b6"
+  },
+  "web/data/shooting.exports.js": {
+    "bytes": 2665575,
+    "sha256": "ad2416e86b770136f7643d1d9db8be464859992eec658ce88c4f437e32a61947"
+  },
+  "web/data/shooting.jpg": {
+    "bytes": 37618,
+    "sha256": "7668c2476da4b3cca1f8f95a02b57dc0924686ef487a518a4afbdf254be3099c"
+  },
+  "web/data/shooting.js": {
+    "bytes": 647542,
+    "sha256": "18082e297a0417d67a483ebf14b9cd34da572f669935a178b2c99d59c190a98c"
+  },
+  "web/data/skillcorner.external.js": {
+    "bytes": 228940,
+    "sha256": "ec8866a57f3eafe05413e034a09471885b5d0af7f4e55da1202b511e1076918c"
+  },
+  "web/data/stands.exports.js": {
+    "bytes": 2641781,
+    "sha256": "7e52ec177fb178ddf17baac383001ffa76956aec715de839c23a8804e8e0e5be"
+  },
+  "web/data/stands.jpg": {
+    "bytes": 38530,
+    "sha256": "2888b6aaf4996b01febba02106be1ee494911ca728830ebee165cf6a23cb71d3"
+  },
+  "web/data/stands.js": {
+    "bytes": 588366,
+    "sha256": "0716db6ebaa1b76cb5a665a7e76e07fe09adf99d5cb4fba57512042c691cc600"
+  },
+  "web/data/teamlate-reference.jpg": {
+    "bytes": 82631,
+    "sha256": "4dceba08044c68882ca2d5453ea1766a0b7fd9492e6d53c416894201a7914565"
+  },
+  "web/data/teamlate.exports.js": {
+    "bytes": 2046215,
+    "sha256": "e0b249f40a34b466f73b6012e6f9355e268bb99c209376ca405dd736595f100f"
+  },
+  "web/data/teamlate.jpg": {
+    "bytes": 10768,
+    "sha256": "64198068296aabfb2dc59888118663c677dda42793415e51e94f38fa4ec5982a"
+  },
+  "web/data/teamlate.js": {
+    "bytes": 146806,
+    "sha256": "a3ce0cea73afb92e707cd68298fe5306c4c9bea1cfa984387a1a590d5bf8d2a0"
+  },
+  "web/data/teamside-reference.jpg": {
+    "bytes": 84850,
+    "sha256": "0481fe7736791020f4d0fadc58e626098dbd5e0ad5e4099b5e6c74a0538f1204"
+  },
+  "web/data/teamside.exports.js": {
+    "bytes": 2203239,
+    "sha256": "6330174c8f0b38250d285738398bcddb1e1984f7a914d286429d426e7397b61b"
+  },
+  "web/data/teamside.jpg": {
+    "bytes": 10778,
+    "sha256": "5a185c942a9c6f46145a70f33597fa6d0241f7045f4a0ebcc9ce22c0748c0a6e"
+  },
+  "web/data/teamside.js": {
+    "bytes": 285402,
+    "sha256": "a75e32717587dfaaae5c410067a1ec1ec584b0d3f64bc2bd0140b44a7f14cef5"
+  },
+  "web/data/touch.exports.js": {
+    "bytes": 1084808,
+    "sha256": "2d768b6ad39ad20089cf57796ecc180b10bcc94b2471e139c907165d55f4ce8d"
+  },
+  "web/data/touch.jpg": {
+    "bytes": 19066,
+    "sha256": "99b156ebe4431462df77466d6ae92810157591ce6a79d62de44cc25ba89a8912"
+  },
+  "web/data/touch.js": {
+    "bytes": 76247,
+    "sha256": "17df918e66f2886ccb119e03bc92e39c72b92193fb5a53ca1c1cf6af92bd9d5d"
+  },
+  "web/data/utrechtday.exports.js": {
+    "bytes": 2247989,
+    "sha256": "3f361fbc2a8a91afb31520ccdef6c823979011b57e1e9e6aa312805c17e91768"
+  },
+  "web/data/utrechtday.jpg": {
+    "bytes": 45268,
+    "sha256": "0e36b462d313005cacfa15ebe3da95abdf41847aafc4cf4a255394ad356f49b5"
+  },
+  "web/data/utrechtday.js": {
+    "bytes": 280738,
+    "sha256": "c346d1e2d9bf9a76fc47b3b03cfb981038c18fe5ab8e87149aea7698e3d5beae"
+  },
+  "web/data/warmup.exports.js": {
+    "bytes": 1017177,
+    "sha256": "61c3f55c032e3bf699bf7deae441c344ec8a96c63e15df41fcadafaefe7bf684"
+  },
+  "web/data/warmup.jpg": {
+    "bytes": 19183,
+    "sha256": "4b0cac9898d56034dd174f048f894c93f244e5b3469c4c53816bd8d3f2667a46"
+  },
+  "web/data/warmup.js": {
+    "bytes": 127214,
+    "sha256": "5160bb5612121b96879b582efaded8ac33e8974f140452c60af0d402800234be"
+  }
+}
