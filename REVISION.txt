@@ -1,4 +1,0 @@
-Field edition 3.0.0, December 2, 2026
-V2 archive SHA-256 c5c9ccf0aa702e54a5310ef2df0082f0e31dfe7e69e13f0d4d22b9cf975c923a
-a090add5783fbe0f843816c57f17938e2f0941b8
-V1 baseline: a99dfc6

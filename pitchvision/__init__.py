@@ -1,1 +1,0 @@
-"""PitchVision soccer video analysis."""

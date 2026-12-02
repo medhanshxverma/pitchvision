@@ -1,6 +1,0 @@
-*.pdf binary
-*.mp4 binary
-*.pt binary
-*.png binary
-*.jpg binary
-*.csv text eol=lf
