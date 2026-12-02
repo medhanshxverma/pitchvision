@@ -11,3 +11,8 @@ poster frame and visual derivatives retain this license.
 Research measurements: PitchVision, using the MIT-licensed TeamTrack v6
 dataset by Atom Scott and colleagues. The university recordings are separate
 from the overhead video. https://www.kaggle.com/datasets/atomscott/teamtrack
+
+Ground-level video: Footballers by Evworo, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Footballers.webm
+https://creativecommons.org/licenses/by-sa/3.0/
+Changes: 12-second muted, resized excerpt; annotated copy adds genuine tracker boxes, IDs and clock. Ground-level derivatives retain CC BY-SA 3.0.

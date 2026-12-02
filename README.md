@@ -1,4 +1,6 @@
-# pitchvision.
+# PitchVision
+
+**Football. Decoded.**
 
 **Field Edition** · Soccer player tracking, from video frame to inspectable evidence.
 
@@ -6,9 +8,15 @@ Pause a clip and select a player. PitchVision shows the detector box, the track�
 
 ![The Field Edition Film Room with soccer footage, a selected track and synchronized tactical view](assets/screenshots/field/film-room.png)
 
-**Try it in 30 seconds.** Extract the source and open **PitchVision.html**. Press **Play**, pause, then select a track in the video or the menu. The included 14-second overhead demo contains 686 person boxes on 112 frames. It works offline without Python. Installing the [release packs](#the-full-offline-field-edition) opens the full application at the same entry point.
+**Try it in 30 seconds.** Extract the source and open **PitchVision.html**. Press **Play**, pause, then select a track in the video or the menu. Choose between the 14-second overhead game (686 observed boxes) and 12 seconds of ground-level training (2,319 observed boxes). Switch on occupancy to see the spatial distribution up to the current frame. It works offline without Python. Installing the [release packs](#the-full-offline-field-edition) opens the full application at the same entry point.
 
-[Watch the 69-second Field Edition walkthrough](assets/demo/PitchVision-Field-Demo.mp4) · [Interview study guide](docs/PitchVision-Field-Interview-Guide.pdf) · [Validation report](docs/PitchVision-Field-Validation.pdf)
+[Watch genuine annotated training footage](site/ground-annotated.mp4) · [Watch the 69-second Field Edition walkthrough](assets/demo/PitchVision-Field-Demo.mp4) · [Interview study guide](docs/PitchVision-Field-Interview-Guide.pdf) · [Validation report](docs/PitchVision-Field-Validation.pdf)
+
+[Engineering case study](docs/CASE_STUDY.md) · [Interface gallery](docs/GALLERY.md) · [Publication validation](docs/publication/VERIFICATION.md)
+
+## The problem
+
+In a panorama, resizing a frame can shrink a far-side player to a few pixels. A pan moves every box even when players stand still. Two players crossing can exchange tracker IDs, and a cut can make a trajectory jump across the screen. PitchVision exposes the frames behind each path so these failures can be inspected.
 
 ## Where the tracker loses players
 
@@ -35,7 +43,11 @@ In the first window, tiling recovered 1,378 of 3,300 reference boxes. The full-f
 |---|---|
 | ![Player Lab with track-level coverage](assets/screenshots/field/player-lab.png) | ![Research Lab showing measured comparisons](assets/screenshots/field/research.png) |
 
-The full viewer lets you select a box, inspect a track’s heatmap, scrub the Tactical Lens, compare two detectors on the same frames and bookmark moments with notes. The portfolio demo distills the player selection and goal-aligned map into one small recording. Its pitch view uses four portable-goal posts and normalized coordinates. The other camera views generally report pixels. Officials and spectators can enter person detections. The system does not identify people by name or measure physical speed on an uncalibrated camera.
+The full viewer lets you select a box, inspect a track’s heatmap, scrub the Tactical Lens, compare two detectors on the same frames and bookmark moments with notes. The portfolio demo includes two camera views. Ground-level training uses image-space footpoints because the camera pans. Its pitch view uses four portable-goal posts and normalized coordinates. The other camera views generally report pixels. Officials and spectators can enter person detections. The system does not identify people by name or measure physical speed on an uncalibrated camera.
+
+![Observed occupancy in image pixels from the licensed Madrid sequence](assets/evidence/madrid-occupancy.png)
+
+The published configuration with both provider samples passed **44 Python tests** and **140 full-viewer browser checks**. Two tests cover historical stock runs omitted from the distribution and were skipped. These are software checks. The university table above is the identity and detection evaluation.
 
 ## From footage to a track
 

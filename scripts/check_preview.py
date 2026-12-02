@@ -45,6 +45,21 @@ def run(browser_path):
                 page.set_viewport_size({"width":390,"height":844})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert page.locator("#research tbody tr").count() == 4 and not errors
+                page.locator("#groundLink").click()
+                page.wait_for_function("video.readyState >= 2 && groundView")
+                assert page.locator("#counts").text_content() == "2319 observed boxes / 144 frames"
+                assert page.locator("#player option").count() == 67
+                page.locator("#seek").evaluate("(e)=>{e.value=60;e.dispatchEvent(new Event('input'))}")
+                page.wait_for_function("!video.seeking && current() === 60")
+                page.select_option("#player", index=1)
+                before = page.locator("#field").evaluate("c=>c.toDataURL()")
+                page.check("#heat")
+                assert before != page.locator("#field").evaluate("c=>c.toDataURL()")
+                page.click("#play")
+                page.wait_for_function("video.currentTime > 5.2")
+                page.click("#play")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                assert not errors
                 count += 1
                 ctx.close()
         finally:

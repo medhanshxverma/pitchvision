@@ -1,8 +1,21 @@
 "use strict";
-const data = window.PREVIEW;
+const groundView = new URLSearchParams(location.search).get("clip") === "ground";
+const data = groundView ? window.GROUND : window.PREVIEW;
 const byId = id => document.getElementById(id);
 const video = byId("video"), boxes = byId("boxes"), field = byId("field");
 const player = byId("player"), seek = byId("seek");
+seek.max = data.frames - 1;
+byId(groundView ? "groundLink" : "overheadLink").setAttribute("aria-current","page");
+if (groundView) {
+  byId("clipTitle").textContent = "Tracking through a pan.";
+  byId("clipIntro").textContent = "Follow a track through 12 seconds of ground-level training. The camera follows the play, so a changing image position reflects both player and camera movement.";
+  byId("mapNote").textContent = "Image-space footpoints, scaled to the video bounds. The camera moves. Occupancy shows observations through the current frame.";
+  byId("modelInfo").textContent = "Precomputed YOLOv8s + BoT-SORT · 12 sampled frames/s";
+  video.poster = "ground.jpg";
+}
+function position(row) {
+  return groundView ? [(row[2]+row[4])/(2*data.width),row[5]/data.height] : [row[8],row[9]];
+}
 const groups = new Map(), frames = Array.from({length: data.frames}, () => []);
 for (const row of data.rows) {
   const id = row[1];
@@ -25,15 +38,30 @@ function draw() {
   map.fillStyle = "#163d30"; map.fillRect(0,0,w,h);
   map.strokeStyle = "#6b8e77"; map.lineWidth = 2;
   map.strokeRect(12,12,w-24,h-24);
-  for (const x of [.14,.86]) {
+  for (const x of (groundView ? [] : [.14,.86])) {
     map.beginPath(); map.moveTo(mx(x),my(.43)); map.lineTo(mx(x),my(.57)); map.stroke();
   }
+  if (byId("heat").checked) {
+    const bins = new Uint16Array(32*20);
+    for (const r of selected ? groups.get(selected) : data.rows) {
+      if (r[0]>frame) continue;
+      const [x,y]=position(r);
+      if (x==null || y==null || x<0 || y<0 || x>1 || y>1) continue;
+      bins[Math.min(19,Math.floor(y*20))*32+Math.min(31,Math.floor(x*32))]++;
+    }
+    const peak=Math.max(...bins,1);
+    bins.forEach((n,i)=>{
+      if (!n) return;
+      map.fillStyle="rgba(255,190,94,"+(.12+.7*n/peak)+")";
+      map.fillRect(mx((i%32)/32),my(Math.floor(i/32)/20),(w-24)/32,(h-24)/20);
+    });
+  }
   if (selected) {
-    const history = groups.get(selected).filter(r=>r[0]<=frame && r[8]!=null && r[9]!=null);
+    const history = groups.get(selected).filter(r=>r[0]<=frame && position(r).every(v=>v!=null));
     map.beginPath(); map.strokeStyle = "#dbfa78"; let last = -2;
     for (const r of history) {
-      if (r[0] !== last+1) map.moveTo(mx(r[8]),my(r[9]));
-      else map.lineTo(mx(r[8]),my(r[9]));
+      if (r[0] !== last+1) map.moveTo(mx(position(r)[0]),my(position(r)[1]));
+      else map.lineTo(mx(position(r)[0]),my(position(r)[1]));
       last = r[0];
     }
     map.stroke();
@@ -44,8 +72,8 @@ function draw() {
     ctx.strokeStyle=color; ctx.lineWidth=3;ctx.strokeRect(r[2],r[3],r[4]-r[2],r[5]-r[3]);
     ctx.fillStyle="#102219";ctx.fillRect(r[2]-1,r[3]-20,50,19);
     ctx.fillStyle=color;ctx.font="bold 16px sans-serif";ctx.fillText(r[1],r[2]+2,r[3]-5);
-    if (r[8]!=null && r[9]!=null) {
-      map.fillStyle=color;map.beginPath();map.arc(mx(r[8]),my(r[9]),6,0,Math.PI*2);map.fill();
+    if (position(r).every(v=>v!=null)) {
+      map.fillStyle=color;map.beginPath();map.arc(mx(position(r)[0]),my(position(r)[1]),6,0,Math.PI*2);map.fill();
     }
   }
   ctx.globalAlpha=map.globalAlpha=1;
@@ -60,6 +88,7 @@ video.onseeked=video.onloadeddata=draw;
 byId("play").onclick=async()=>{if(video.paused){try{await video.play();}catch{byId("coverage").textContent="Playback needs a browser with H.264 support.";}}else video.pause();};
 seek.oninput=()=>{const t=Number(seek.value)/data.fps;video.pause();video.currentTime=t;};
 player.onchange=draw;
+byId("heat").onchange=draw;
 boxes.onclick=event=>{
   const rect=boxes.getBoundingClientRect(),x=(event.clientX-rect.left)*data.width/rect.width,y=(event.clientY-rect.top)*data.height/rect.height;
   const hit=frames[current()].filter(r=>x>=r[2]-5&&x<=r[4]+5&&y>=r[3]-5&&y<=r[5]+5).sort((a,b)=>b[6]-a[6])[0];
@@ -76,7 +105,7 @@ if (location.hostname === "medhanshxverma.github.io" && location.pathname.starts
 }
 
 async function loadClip() {
-  const path = "overhead.mp4";
+  const path = groundView ? "ground.mp4" : "overhead.mp4";
   if (location.protocol === "file:") {
     video.src = path;
     return;
