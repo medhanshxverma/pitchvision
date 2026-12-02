@@ -99,7 +99,7 @@ draw();
 
 if (location.hostname === "medhanshxverma.github.io" && location.pathname.startsWith("/pitchvision/")) {
   const link = document.createElement("a");
-  link.href = "https://github.com/medhanshxverma/pitchvision/tree/v2.0.0";
+  link.href = "https://github.com/medhanshxverma/pitchvision/tree/main/site";
   link.textContent = "Source code";
   byId("repo").append(" · ", link);
 }

@@ -1,5 +1,16 @@
 # Publication verification · 2 December 2026
 
+## Public launch
+
+A signed-out clone of [the public repository](https://github.com/medhanshxverma/pitchvision) contained 181 tracked files. Git verified the original annotated tag `d811b5ab` and its commit `9ec8c085` as an ancestor of the published main branch. The profile shows PitchVision as a pinned project.
+
+- [GitHub Pages](https://medhanshxverma.github.io/pitchvision/) serves two precomputed sequences. Both videos played from the public URL. Track selection, occupancy and the research table worked. All 12 public site payloads matched the deployment files by SHA-256.
+- The [v2.0.0 release](https://github.com/medhanshxverma/pitchvision/releases/tag/v2.0.0) has 16 uploaded assets plus the two source archives GitHub generates. All 16 uploaded files were downloaded anonymously and matched the staged release by SHA-256. The nine packs restore the 432 assets used by the full viewer.
+- The public README rendered with five images, three tables and a working live-demo link. The signed-out GitHub profile displayed the pin.
+- [GitHub Actions](https://github.com/medhanshxverma/pitchvision/actions/runs/46960391867) installed the CPU dependencies and a separately acquired YOLOv8n weight file. The source checkout passed 29 Python tests and three Node geometry tests. Seventeen Python cases skipped without the optional full-edition inputs. The fully installed results are below.
+
+## Archived distribution checks
+
 The original Field Edition and the GitHub distribution are separate builds. Tests below ran in a Linux environment against the publication copy. The full suite ran with optional weights acquired separately. No Mac, public GitHub repository, GitHub Release or live Pages deployment was used for these tests.
 
 | Check | Observed outcome |
@@ -20,4 +31,4 @@ The original Field Edition and the GitHub distribution are separate builds. Test
 
 The three Python totals represent different installations of the same suite. The 139 and 140 browser checks overlap. The fresh inference clip was re-encoded for the web demo and processed with the smoke-test settings; its count is separate from the published 686-box overhead run. Evaluation for both university windows uses recorded predictions from the Field Edition. The source archive retains its earlier logs under docs/field.
 
-The GitHub connector identified the requested account. Its repository lookup returned 404 and its search returned no match. The connector had no create-repository operation. The CLI lacked an authenticated session, and the cloud GitHub creation page required sign-in. Repository ownership after creation, remote rendering, release downloads and public hosting must be verified on GitHub after the owner publishes. [Publishing commands](PUBLISH.md)
+The published tag retains the original distribution. The public main branch adds the second portfolio clip, case study, gallery and launch documentation. [Maintainer publishing guide](PUBLISH.md)
